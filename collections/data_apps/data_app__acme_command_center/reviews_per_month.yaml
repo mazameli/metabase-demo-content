@@ -1,0 +1,33 @@
+name: Reviews per month
+entity_id: Ak8tUwo8CvGcYzGWB2OWt
+creator_id: maz@metabase.com
+display: line
+collection_id: qle8pvk_sdlw7xyotoj6R
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: month
+      - - Sample Database
+        - null
+        - REVIEWS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - REVIEWS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

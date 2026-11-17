@@ -1,5 +1,7 @@
-name: "Data App: acme-command-center"
-namespace: data-apps
+name: 'Data App: acme-command-center'
 entity_id: qle8pvk_sdlw7xyotoj6R
+slug: data_app__acme_command_center
+namespace: data-apps
 serdes/meta:
 - model: Collection
+is_remote_synced: true

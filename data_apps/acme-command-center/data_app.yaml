@@ -1,16 +1,10 @@
-version: 1
-
-name: Acme Command Center
-
-slug: acme-command-center
-
-description: One place to check Acme's sales, customers, and product feedback.
-
-path: ./dist/index.js
-
+allowed_hosts: []
 collection: qle8pvk_sdlw7xyotoj6R
-
+description: One place to check Acme's sales, customers, and product feedback.
 entity_id: 1bh0leLDT0vOfo-tDqnkX
-
+name: Acme Command Center
+path: dist/index.js
+slug: acme-command-center
+version: 1
 serdes/meta:
 - model: DataApp

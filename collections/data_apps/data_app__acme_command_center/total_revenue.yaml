@@ -1,0 +1,33 @@
+name: Total revenue
+entity_id: CI5_w4JmlxcWa9vA3sijY
+creator_id: maz@metabase.com
+display: scalar
+collection_id: qle8pvk_sdlw7xyotoj6R
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - TOTAL
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings:
+  column_settings: {}
+  scalar.prefix: $
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question
