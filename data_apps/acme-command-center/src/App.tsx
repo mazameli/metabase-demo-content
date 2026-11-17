@@ -1,23 +1,24 @@
 import { StaticQuestion } from "@metabase/embedding-sdk-react";
 import { useState } from "react";
 
-// Saved questions from the synced "Acme Analytics" collection, by entity ID,
-// so the app works on any instance that pulls this repository.
+// Saved questions in the app's own collection (collections/data_apps/
+// data_app__acme_command_center), by entity ID. A data app can only read
+// questions in its collection, so these are copies of the Acme Analytics ones.
 const QUESTIONS = {
-  totalRevenue: "vb5aqVXd4lSSGsVgNrnHL",
-  orders: "l-y5tS7UrjwC4KcxAAI5k",
-  averageOrderValue: "Is22abZs_WdvuQtZx2K4T",
-  revenueByMonth: "RejsuvJGuFC9kG_gthQ52",
-  revenueByCategory: "w_w1HfROkLG_PUKZJ5Dxe",
-  topProducts: "JihVFDFM3p2KELKPMhnO_",
-  newCustomers: "Fpp2YkzsVlQzP3X8LAwOP",
-  customersBySource: "_bqvbRnXnniEzkUs6Kiiu",
-  customersByState: "aeimwVMm8lRED8HbruEZ7",
-  revenueBySource: "E2h7GKsBSGWmD435kvsA1",
-  ratingByCategory: "rqW0y_l48gVPW2wmiHqqC",
-  productsByCategory: "oEPASi8CBfDdCKyBnK8Am",
-  reviewsPerMonth: "O5LRIc-_TOSaZBZqhAFFQ",
-  lowestRated: "RehEk-g1ST07Ivtz4GXie",
+  totalRevenue: "CI5_w4JmlxcWa9vA3sijY",
+  orders: "rauDqsYODuSXnjgBCx_kY",
+  averageOrderValue: "KaLuRIumf3koqPK1cgaLS",
+  revenueByMonth: "ZGvTUimh9oWwW0CMk3DQR",
+  revenueByCategory: "d09Yj8mM61OsVoALyNVRr",
+  topProducts: "TS6bdvutoxX_lh8aTu48I",
+  newCustomers: "qLuYPKqPqGNa37QCZsLNi",
+  customersBySource: "G-wAroMuJhR8_bF0ZZpHm",
+  customersByState: "gJyGy_oWbcT5fJpgy9YBi",
+  revenueBySource: "NkDN_LhK8MMQWzKR5hoC3",
+  ratingByCategory: "P2eD-uqaS4fA3tHD9Nm08",
+  productsByCategory: "dw4-csJIug42zHd7tJYvN",
+  reviewsPerMonth: "Ak8tUwo8CvGcYzGWB2OWt",
+  lowestRated: "qwDtttuqDMHFQxziD83dX",
 } as const;
 
 type Tile = {
