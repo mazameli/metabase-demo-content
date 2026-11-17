@@ -1,0 +1,16 @@
+version: 1
+
+name: Acme Command Center
+
+slug: acme-command-center
+
+description: One place to check Acme's sales, customers, and product feedback.
+
+path: ./dist/index.js
+
+collection: qle8pvk_sdlw7xyotoj6R
+
+entity_id: 1bh0leLDT0vOfo-tDqnkX
+
+serdes/meta:
+- model: DataApp

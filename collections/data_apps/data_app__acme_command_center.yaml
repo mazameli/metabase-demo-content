@@ -1,0 +1,5 @@
+name: "Data App: acme-command-center"
+namespace: data-apps
+entity_id: qle8pvk_sdlw7xyotoj6R
+serdes/meta:
+- model: Collection
