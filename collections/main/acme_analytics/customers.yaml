@@ -1,0 +1,8 @@
+name: Customers
+description: Who our customers are and where they come from.
+entity_id: APSXXb_mrg7dWhColT4gQ
+slug: customers
+parent_id: 5zbkyEG6A_FOPMdcFLh-g
+serdes/meta:
+- model: Collection
+is_remote_synced: true

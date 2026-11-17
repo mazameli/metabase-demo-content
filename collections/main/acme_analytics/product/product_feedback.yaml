@@ -1,0 +1,100 @@
+name: Product feedback
+description: How customers rate the catalog.
+entity_id: BCIL6FM1VTC_2y3BBg1Ns
+creator_id: maz@metabase.com
+collection_id: 2b--nQq751PO7Q8j5Omqi
+parameters:
+- id: 975738de
+  name: Category
+  sectionId: string
+  slug: category
+  type: string/=
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: YIfdjFfTORDQBF8ALwFvA
+  card_id: rqW0y_l48gVPW2wmiHqqC
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings:
+  - card_id: rqW0y_l48gVPW2wmiHqqC
+    parameter_id: 975738de
+    target:
+    - dimension
+    - - field
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - CATEGORY
+      - null
+  series: []
+  visualization_settings: {}
+- entity_id: TQrmGSoV10DB02rF2pFgc
+  card_id: oEPASi8CBfDdCKyBnK8Am
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings:
+  - card_id: oEPASi8CBfDdCKyBnK8Am
+    parameter_id: 975738de
+    target:
+    - dimension
+    - - field
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - CATEGORY
+      - null
+  series: []
+  visualization_settings: {}
+- entity_id: TeecujKmi0H6PvA8VeQod
+  card_id: O5LRIc-_TOSaZBZqhAFFQ
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 5
+  inline_parameters: []
+  parameter_mappings:
+  - card_id: O5LRIc-_TOSaZBZqhAFFQ
+    parameter_id: 975738de
+    target:
+    - dimension
+    - - field
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - CATEGORY
+      - source-field:
+        - Sample Database
+        - null
+        - REVIEWS
+        - PRODUCT_ID
+  series: []
+  visualization_settings: {}
+- entity_id: _X9NBgGSfl6uSShpQOeLe
+  card_id: RehEk-g1ST07Ivtz4GXie
+  row: 11
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings:
+  - card_id: RehEk-g1ST07Ivtz4GXie
+    parameter_id: 975738de
+    target:
+    - dimension
+    - - field
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - CATEGORY
+      - null
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

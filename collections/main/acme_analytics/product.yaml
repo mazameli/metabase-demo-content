@@ -1,0 +1,8 @@
+name: Product
+description: Ratings and reviews across the catalog.
+entity_id: 2b--nQq751PO7Q8j5Omqi
+slug: product
+parent_id: 5zbkyEG6A_FOPMdcFLh-g
+serdes/meta:
+- model: Collection
+is_remote_synced: true
