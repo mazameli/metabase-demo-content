@@ -55,8 +55,8 @@ const TABS: Tab[] = [
     label: "Customers",
     summary: "Growth, acquisition channels, and geography.",
     tiles: [
-      { title: "New customers by month", questionId: QUESTIONS.newCustomers, span: 8, height: 320 },
-      { title: "Customers by source", questionId: QUESTIONS.customersBySource, span: 4, height: 320 },
+      { title: "New customers by month", questionId: QUESTIONS.newCustomers, span: 7, height: 320 },
+      { title: "Customers by source", questionId: QUESTIONS.customersBySource, span: 5, height: 320 },
       { title: "Customers by state", questionId: QUESTIONS.customersByState, span: 7, height: 360 },
       { title: "Revenue by source", questionId: QUESTIONS.revenueBySource, span: 5, height: 360 },
     ],
