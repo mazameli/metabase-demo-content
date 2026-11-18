@@ -1,0 +1,41 @@
+name: Renewals overview
+description: Renewals overview for Revenue.
+entity_id: kwmXv50tuP7--C3lKr3vH
+creator_id: maz@metabase.com
+collection_id: jYRp7P3FTcqt6glZKBEGi
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: U0qCDDpubxNOMjGHLpuUL
+  card_id: MxQA4zKEuUi_pgpPEQNv6
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: gr2i-QYL7P_oZHE-tvHi6
+  card_id: YbiEd0A97Gt8k9kUM-Wc1
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 2amGU1SGDLTIQPWhNrnkt
+  card_id: 9I4yszOS8_xLCPHHBU5cA
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

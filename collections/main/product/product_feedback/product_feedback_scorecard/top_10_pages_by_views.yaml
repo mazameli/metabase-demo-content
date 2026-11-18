@@ -1,0 +1,47 @@
+name: Top 10 pages by views
+entity_id: DK8bO9TlJVnEPbP-d4CEj
+creator_id: maz@metabase.com
+display: row
+collection_id: YsouTgbXg8YFNaHn8pL2n
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - lib/uuid: b6f5654d-0b83-48f8-85d2-8f885a71ce05
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - PRODUCTS
+          - PRICE
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - VENDOR
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - b6f5654d-0b83-48f8-85d2-8f885a71ce05
+    source-table:
+    - Sample Database
+    - null
+    - PRODUCTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 64nUaxAgzD6fddCOw2MZg
+type: question

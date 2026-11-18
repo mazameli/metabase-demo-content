@@ -1,0 +1,40 @@
+name: Top 10 features by usage
+entity_id: vqlNiv6syMmoKfjeSTTye
+creator_id: maz@metabase.com
+display: row
+collection_id: YsouTgbXg8YFNaHn8pL2n
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 50a7b1b6-6aa2-4920-9b07-6450bb6425ef
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - PAGE_URL
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 50a7b1b6-6aa2-4920-9b07-6450bb6425ef
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: oLZoY_bpKyE69fmoMv-LU
+type: question

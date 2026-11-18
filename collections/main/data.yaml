@@ -1,0 +1,7 @@
+name: Data
+description: Official data dashboards and questions.
+entity_id: QV_U3DL4sxDdih4ZRahbL
+slug: data
+serdes/meta:
+- model: Collection
+is_remote_synced: true

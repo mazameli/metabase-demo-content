@@ -1,0 +1,32 @@
+name: CSAT
+entity_id: 7-qhnfJBXmoTOnjpGkgUi
+creator_id: maz@metabase.com
+display: scalar
+collection_id: QbjlyxPMFe_u2h5EAJMgA
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - FEEDBACK
+          - RATING
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: p0iJO8Hm_BNTL1DHVIAeQ
+type: question

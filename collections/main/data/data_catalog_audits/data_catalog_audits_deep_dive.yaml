@@ -1,0 +1,41 @@
+name: Data catalog audits deep dive
+description: Data catalog audits deep dive for Data.
+entity_id: BbRyLE6xII68rADD23YQX
+creator_id: maz@metabase.com
+collection_id: VRc45VGwBCuib-yZmXkHu
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: hxHT8xdNpK3cuEK6QsmLV
+  card_id: L4RqifX6EKVhkQ0yi8Yjh
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: t603T5RTeuyf09O1A4vyj
+  card_id: WIfNffOQV70BWOg1JiDFv
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ETzD0uFW75IrSS2Z-nOHS
+  card_id: M77NA2CRnEmTsBuedDXdr
+  row: 13
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

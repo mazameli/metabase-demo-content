@@ -1,0 +1,33 @@
+name: Returns processed per quarter
+entity_id: Kjo0rZp852Oh73f1HJf9h
+creator_id: maz@metabase.com
+display: area
+collection_id: tRoqnM3hFXe36m8czpReR
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - ORDERS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

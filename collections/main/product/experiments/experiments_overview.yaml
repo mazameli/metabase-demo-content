@@ -1,0 +1,41 @@
+name: Experiments overview
+description: Experiments overview for Product.
+entity_id: 8Qcn_EGMnpLf1nsG-wO9X
+creator_id: maz@metabase.com
+collection_id: -Zsxm2Ate8etJL3HENxh9
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: bfZSsKhNKnShhcEGJJIYf
+  card_id: BQQ_GlQu65Zpu43QOqgsF
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: VcLL2xpK9vdnnVCXL37qw
+  card_id: kLSifjvLOd2Ki0NyhrJBr
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: quOSyOMNYWvWZYJvRF_9u
+  card_id: pMVugHlKDMr47nxelGtxV
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

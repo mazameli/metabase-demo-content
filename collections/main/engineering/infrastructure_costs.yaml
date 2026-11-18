@@ -1,0 +1,7 @@
+name: Infrastructure costs
+entity_id: 8DjMjHB5GRyF9OQuhWySE
+slug: infrastructure_costs
+parent_id: 80og4wIn1PuLjiWIxR_JQ
+serdes/meta:
+- model: Collection
+is_remote_synced: true

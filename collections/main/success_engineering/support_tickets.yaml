@@ -1,0 +1,7 @@
+name: Support tickets
+entity_id: RR-k1MNEW_tKlRZKjpodO
+slug: support_tickets
+parent_id: CtxBWEeq5Ti4h-aZSicbb
+serdes/meta:
+- model: Collection
+is_remote_synced: true

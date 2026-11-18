@@ -1,0 +1,34 @@
+name: Events ingested per week
+entity_id: pvzobpy8sR111Fiwl2Eb0
+creator_id: maz@metabase.com
+display: bar
+collection_id: VRc45VGwBCuib-yZmXkHu
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: week
+      - - Sample Database
+        - null
+        - REVIEWS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - REVIEWS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: T6wYoMNvT8wX7ZdqDYHBe
+type: question

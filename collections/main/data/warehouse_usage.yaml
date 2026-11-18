@@ -1,0 +1,7 @@
+name: Warehouse usage
+entity_id: 1PhcnUFFp-lxNC_kheqGx
+slug: warehouse_usage
+parent_id: QV_U3DL4sxDdih4ZRahbL
+serdes/meta:
+- model: Collection
+is_remote_synced: true

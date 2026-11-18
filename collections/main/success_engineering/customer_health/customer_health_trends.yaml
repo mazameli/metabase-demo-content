@@ -1,0 +1,61 @@
+name: Customer health trends
+description: Customer health trends for Success Engineering.
+entity_id: 5aPEOrRG-7zb89JQHlttX
+creator_id: maz@metabase.com
+collection_id: Hr_aMa43fUyOojw8bao9i
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: LSZP74Jz1DhxUa44188k_
+  card_id: OTJmN_GuAaMPnhd1bW8Kj
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: CrXKoelu-2VU3PgbsbX-9
+  card_id: heRiQY7YjY2QMoD5mSQgY
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: vyy7OF0xfxx56PYo8Q5uC
+  card_id: vd5H9QtD0t3GkbiwqfGWV
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: UBK5i1lY98VPdcTPLpwCH
+  card_id: JK_07nafsFnuhxn2IR7d2
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 2S87SGdJrBq1M-veK1JqA
+  card_id: ETQlUYH7hlL-emVld2j36
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

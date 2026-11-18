@@ -1,0 +1,61 @@
+name: Onboarding success health check
+description: Onboarding success health check for Success Engineering.
+entity_id: p0iJO8Hm_BNTL1DHVIAeQ
+creator_id: maz@metabase.com
+collection_id: QbjlyxPMFe_u2h5EAJMgA
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 6ts4_UgwDsiCqLJSnRw9Z
+  card_id: i3o4qsKk0SBACRb8IfD_C
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: JehK_JLMAElMAJXCCENdx
+  card_id: 7-qhnfJBXmoTOnjpGkgUi
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: IFASMf6Ot48posCMUo8_Y
+  card_id: GRQFJKomuK0cr72WkinbL
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: EC5dSA17WftOHXRZ9Qn52
+  card_id: yDtvCXg9U3rkLbabYaoF7
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: GUHS7oh0UfRSX3_xwjiDl
+  card_id: l7EDXDmqjnw2qRWylXCId
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

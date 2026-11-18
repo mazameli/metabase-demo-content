@@ -1,0 +1,25 @@
+name: Error budget remaining
+entity_id: Eg1R9y61dVul_oLS03qGh
+creator_id: maz@metabase.com
+display: scalar
+collection_id: 8DjMjHB5GRyF9OQuhWySE
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: yibKpBO4JdujOHcwUXpOV
+type: question

@@ -1,0 +1,71 @@
+name: Compensation trends
+description: Compensation trends for People.
+entity_id: 7sjudvJ27FgNBxqHf5nID
+creator_id: maz@metabase.com
+collection_id: ZTM_NNstZLz-qa_sZxnUC
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: HRCheb5T5V3dTaSBvVhQ2
+  card_id: cy82MaR0gmecz-p9RLzPj
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: VyxjpnYLuJDj9wg6WArPA
+  card_id: XRuYQLL-lu1-queHKfeRn
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: N-SBSCVaVVeMxyHq29Xro
+  card_id: IPReUR4uufvjg7DRahgSD
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: sVZ-l6aTMiSMzG2JDPo5e
+  card_id: 49J0hxscFaB8IXOZjgwDI
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ZBQXpA7aN4My8Scs4wHzT
+  card_id: o6R5vuWjo4nl7kxLlIaSV
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 1cjPdxjLOXK4uW86ejfKg
+  card_id: ec0uZFfLi4T7M-9yJCVcv
+  row: 9
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

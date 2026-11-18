@@ -1,0 +1,61 @@
+name: Data catalog audits trends
+description: Data catalog audits trends for Data.
+entity_id: 3C5yXNmcN_LkoUPrjbQ0q
+creator_id: maz@metabase.com
+collection_id: VRc45VGwBCuib-yZmXkHu
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: Q6YnC8O63fYeXlpYMKrjv
+  card_id: lz79RAla_gsjX4ZTmIi-X
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: kRfy2XotSErYOZ9tEvrM0
+  card_id: Eex5d4GDiyYbF4J2QojaB
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: KXf8YnMpt0QyStXrACVHx
+  card_id: en-_cgNgDJ4Q7OI5ngo7S
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: S__PPy9sRo35bf-yGP1qg
+  card_id: SHumKhz4XjnpqSGpBS32t
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: gImQlxLPCoN3Q67OJuAS7
+  card_id: ZbZulTKeAz2FmDvmdDAx-
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

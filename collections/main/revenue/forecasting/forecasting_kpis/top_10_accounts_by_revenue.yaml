@@ -1,0 +1,52 @@
+name: Top 10 accounts by revenue
+entity_id: ddWhdKf7gVTCSiA0iby0w
+creator_id: maz@metabase.com
+display: row
+collection_id: zHtE8X-aj6mc25-Q3htGV
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - lib/uuid: 1adb58c2-976a-4e20-afa1-27774a6c76e5
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - TOTAL
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - TITLE
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 1adb58c2-976a-4e20-afa1-27774a6c76e5
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 47fxBk6yw60hQJy31yfUY
+type: question

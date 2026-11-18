@@ -1,0 +1,41 @@
+name: On-call trends
+description: On-call trends for Engineering.
+entity_id: Zg4f7WQO1pOmvL8Ov0D7n
+creator_id: maz@metabase.com
+collection_id: Z9Wgrc6VbFrKp3m0AqpYV
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: Baujjnjs2FzUEgaMv6cfb
+  card_id: RguZVNol0-kloAI8vPsD_
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: jICjui1DLJB_BmfBN9WKi
+  card_id: wpaLWFhkmgFe_b_Y8ujfO
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: G53C5ZcLd5_Y88aUIYcq6
+  card_id: Crj2RNpNdcNmaiFPdgKAM
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

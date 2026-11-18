@@ -1,0 +1,41 @@
+name: Shipments per week
+entity_id: igEfcV2bdpryhbD7Ngbd0
+creator_id: maz@metabase.com
+display: bar
+collection_id: ALJMZdmLOJeAf9MxY4qii
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - INVOICES
+          - PAYMENT
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: week
+      - - Sample Database
+        - null
+        - INVOICES
+        - DATE_RECEIVED
+    source-table:
+    - Sample Database
+    - null
+    - INVOICES
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: xC_CAsXYN0HRqWt60JmLl
+type: question

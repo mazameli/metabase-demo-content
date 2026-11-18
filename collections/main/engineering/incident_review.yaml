@@ -1,0 +1,7 @@
+name: Incident review
+entity_id: c9edz2QnkdL-Zfb8sAUUR
+slug: incident_review
+parent_id: 80og4wIn1PuLjiWIxR_JQ
+serdes/meta:
+- model: Collection
+is_remote_synced: true

@@ -1,0 +1,7 @@
+name: Paid media
+entity_id: h86joYtP9fdg5NmZb8f8Y
+slug: paid_media
+parent_id: rZKzF1tw70I8ySjtB6-8h
+serdes/meta:
+- model: Collection
+is_remote_synced: true

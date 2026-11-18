@@ -1,0 +1,41 @@
+name: Error events per month
+entity_id: 8S_ZIUZTRuaGQNaZgtqwR
+creator_id: maz@metabase.com
+display: line
+collection_id: Z9Wgrc6VbFrKp3m0AqpYV
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - FEEDBACK
+          - RATING
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: month
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - DATE_RECEIVED
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 2ku5amorBDvJPq9Xq9D2L
+type: question

@@ -1,0 +1,71 @@
+name: Experiments trends
+description: Experiments trends for Product.
+entity_id: uuswGiU60lvCi60wAOMNt
+creator_id: maz@metabase.com
+collection_id: -Zsxm2Ate8etJL3HENxh9
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: FfYAzhBbewPp4_AuNFKpt
+  card_id: jKXXunkOT6KAKOhX2VkxY
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 24w0yW4UTfVETRbNoNnME
+  card_id: n3tCxt7ISwBcQFvjICJBN
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: MRjXtrdelqV2stUNHxAys
+  card_id: 6dar775jyd7dcRHPHrI9c
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: rsgVNUXu_RzUfeGd5ljGz
+  card_id: 4tM-VxVUooGpZrI20KBCt
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: VJkh5UNBFyEFxm4f9cc80
+  card_id: f15i1oiiZkNh14fzKqdG4
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: gRxRJ9_eYzMqj0ecjbVxY
+  card_id: 6D0ZCxziWn67PL40GOvbU
+  row: 9
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

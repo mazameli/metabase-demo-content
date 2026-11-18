@@ -1,0 +1,39 @@
+name: Top 10 error-producing pages (2)
+entity_id: QNuQcxCCBCKufn3tQOITc
+creator_id: maz@metabase.com
+display: row
+collection_id: Y33z2GReQX5iu6XUev5jT
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 641f4020-c5ab-4df6-ba93-1b6c45ac6607
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - COUNTRY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 641f4020-c5ab-4df6-ba93-1b6c45ac6607
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

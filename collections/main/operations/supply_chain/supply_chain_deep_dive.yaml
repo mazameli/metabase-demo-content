@@ -1,0 +1,41 @@
+name: Supply chain deep dive
+description: Supply chain deep dive for Operations.
+entity_id: l7Hl6E3rJ09kR6_auz8eS
+creator_id: maz@metabase.com
+collection_id: HIxZAz8FPw1pugfW_nKdA
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: tSTJ9pc-Voaoh1EF1RnVH
+  card_id: EbZL-qLeHHdkqejxMQTMR
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: mfcp5-SvPpPIYgOxesqW6
+  card_id: Yk2L3S-Ley7fkp5dkCo6H
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: vddamRPfydjSPHqcZKUmZ
+  card_id: 3Otkm2yeMDHJL1E-tJOQI
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

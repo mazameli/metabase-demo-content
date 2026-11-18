@@ -1,0 +1,34 @@
+name: Health checks per quarter
+entity_id: MRmFSjNRtQ1EKXHObIbiE
+creator_id: maz@metabase.com
+display: area
+collection_id: DhiLdWsEWieVmhBU1NfPT
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - TIMESTAMP
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: l01lWzNzVQ8n2u7FHxICk
+type: question

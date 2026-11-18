@@ -1,0 +1,45 @@
+name: Top 10 busiest services
+entity_id: WvKn0hRcpBCp8ZhdF8Msi
+creator_id: maz@metabase.com
+display: row
+collection_id: 0AG-N_qYvk86C0L501Efh
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: a9d9f50f-c8c8-493e-b28d-0985618e72e8
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - VENDOR
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - a9d9f50f-c8c8-493e-b28d-0985618e72e8
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: m2t3EEYH9wamtd5S87xMV
+type: question

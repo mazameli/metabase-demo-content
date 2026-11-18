@@ -1,0 +1,62 @@
+name: Latest tickets
+entity_id: GBcIbK39naHAQ2WVWkobM
+creator_id: maz@metabase.com
+display: table
+collection_id: DhiLdWsEWieVmhBU1NfPT
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - fields:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - DATE_RECEIVED
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - EMAIL
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - RATING_MAPPED
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - BODY
+    limit: 25
+    order-by:
+    - - desc
+      - {}
+      - - field
+        - base-type: type/DateTime
+          effective-type: type/DateTime
+        - - Sample Database
+          - null
+          - FEEDBACK
+          - DATE_RECEIVED
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: l01lWzNzVQ8n2u7FHxICk
+type: question

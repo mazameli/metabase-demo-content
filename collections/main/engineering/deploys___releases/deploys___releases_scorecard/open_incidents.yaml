@@ -1,0 +1,32 @@
+name: Open incidents
+entity_id: bB_8HbPkH1qAp3PzwblDD
+creator_id: maz@metabase.com
+display: scalar
+collection_id: 0AG-N_qYvk86C0L501Efh
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - FEEDBACK
+          - RATING
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: m2t3EEYH9wamtd5S87xMV
+type: question

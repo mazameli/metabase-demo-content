@@ -1,0 +1,46 @@
+name: Top 10 tables by row count
+entity_id: 0uyhofrGUkF4psbBbpM6w
+creator_id: maz@metabase.com
+display: row
+collection_id: WWl_7DtUIWOidImJrRyQ_
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - lib/uuid: d152babc-e249-4a50-a59e-165c30eda8e2
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - PRODUCTS
+          - PRICE
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - VENDOR
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - d152babc-e249-4a50-a59e-165c30eda8e2
+    source-table:
+    - Sample Database
+    - null
+    - PRODUCTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

@@ -1,0 +1,41 @@
+name: Paid media KPIs
+description: Paid media KPIs for Marketing & Growth.
+entity_id: -mfn-TaI8iA2RE-ylMrgP
+creator_id: maz@metabase.com
+collection_id: h86joYtP9fdg5NmZb8f8Y
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: Mc_noExbEj1ZbpWzwDkc4
+  card_id: y7feht1fIvIDSU87LsDbv
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: pYS0QM1EsSgp1F_K69KpX
+  card_id: LC-sKfwESkexSruHUFUVp
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: jl2UndiwFUrx43c0hx-GU
+  card_id: LxfzvxFZgrbnWONODJE0d
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

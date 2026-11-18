@@ -1,0 +1,61 @@
+name: Infrastructure costs overview
+description: Infrastructure costs overview for Engineering.
+entity_id: Dl-Xqds_Qv5TuxaYTD1iz
+creator_id: maz@metabase.com
+collection_id: 8DjMjHB5GRyF9OQuhWySE
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: -5puDKzEPGAS--GenLY7c
+  card_id: _VLX_In2XvwQwEhOS7kyu
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: AtF7Vsrmwxer3EpHHqvJP
+  card_id: GDtMB4106SHUAyySZ4tik
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: H7MCEiXXiJvTD1rb5Xxo0
+  card_id: HbXPKoPTbhirqmbnb-Tfu
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: JoJMcsYOHHFV0mpGmkr_Z
+  card_id: sYb9WWG6rsSY2MlcmgPoQ
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: d9ePfnk6xXVy5O9gjICH3
+  card_id: 6P1Ymq1s1hZVrThkfbVCr
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

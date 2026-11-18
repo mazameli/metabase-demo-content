@@ -1,0 +1,32 @@
+name: Events today
+entity_id: vXcMXaBbUB7JKKQiJ-Jne
+creator_id: maz@metabase.com
+display: scalar
+collection_id: YUOagFebfp1FaPKuHxTby
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - ACCOUNTS
+          - SEATS
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: v9XR6Upkqk3czn1koPi56
+type: question

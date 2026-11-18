@@ -1,0 +1,34 @@
+name: Churned accounts per week
+entity_id: EoW76JJ4bumlS1y3y1pEX
+creator_id: maz@metabase.com
+display: line
+collection_id: ILY2ff1QzP4W_H3oetne9
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: week
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - CANCELED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: YheuQwMb_xX-aNu4kw_fh
+type: question

@@ -1,0 +1,25 @@
+name: Leads this month
+entity_id: 48kExJJqJ5IBp4vAICW4M
+creator_id: maz@metabase.com
+display: scalar
+collection_id: GzBPPOJQbFExl52pqXFcI
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: xeQJZ4xcs0MZBMz5mi4z5
+type: question

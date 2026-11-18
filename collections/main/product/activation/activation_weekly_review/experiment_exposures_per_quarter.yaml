@@ -1,0 +1,34 @@
+name: Experiment exposures per quarter
+entity_id: _dpklKJCiIb6cKzwjUa2Y
+creator_id: maz@metabase.com
+display: line
+collection_id: YUOagFebfp1FaPKuHxTby
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 5F5VgbGNR3BpHaNDRmdoH
+type: question

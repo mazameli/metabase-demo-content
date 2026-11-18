@@ -1,0 +1,61 @@
+name: Compensation deep dive
+description: Compensation deep dive for People.
+entity_id: hrArAzvZbZ0OhiirlDjY3
+creator_id: maz@metabase.com
+collection_id: ZTM_NNstZLz-qa_sZxnUC
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: vcMViA14KrmLBAGpsKPte
+  card_id: ROdVBWZrgg3wwwl4FAjIO
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 7X_Kt7klNVIp4mQjB2Ldp
+  card_id: Ph-p53tiPZW9OJoWxXQ23
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: j2s8EBIYXDdQr33r7r61w
+  card_id: LE7jxOWG7qD6RFTk-bY_8
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: KAn1HDBIrOepgb4LriHil
+  card_id: qb1NnzavtRlwznac4-hMd
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: VyXWflyrJMnUhfKtqujCG
+  card_id: gMm64FtRp6jXI68C233IH
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

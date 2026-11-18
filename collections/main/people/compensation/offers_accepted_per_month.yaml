@@ -1,0 +1,33 @@
+name: Offers accepted per month
+entity_id: _JubnvFqVmM5OXq8xGGhG
+creator_id: maz@metabase.com
+display: bar
+collection_id: ZTM_NNstZLz-qa_sZxnUC
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: month
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - CANCELED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

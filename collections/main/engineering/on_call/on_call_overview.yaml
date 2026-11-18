@@ -1,0 +1,51 @@
+name: On-call overview
+description: On-call overview for Engineering.
+entity_id: 2ku5amorBDvJPq9Xq9D2L
+creator_id: maz@metabase.com
+collection_id: Z9Wgrc6VbFrKp3m0AqpYV
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: t6O_a5qg-WCsY81BlzHVa
+  card_id: _mVwdolKX46F4XsU2Hedu
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 45i-oVPgkUnV9iHsx1hYs
+  card_id: 5-mXPNZy3Dq0L2P5udCtE
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: _umuKciILfuLecz_QFVpA
+  card_id: XWNHztggPdGFrhwuyCqyL
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ouZ6Ki9q2qnQqjSgSXXCJ
+  card_id: 8S_ZIUZTRuaGQNaZgtqwR
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

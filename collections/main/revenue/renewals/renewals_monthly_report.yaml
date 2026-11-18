@@ -1,0 +1,51 @@
+name: Renewals monthly report
+description: Renewals monthly report for Revenue.
+entity_id: nbZ6rrLmECH8NXAPU4a8-
+creator_id: maz@metabase.com
+collection_id: jYRp7P3FTcqt6glZKBEGi
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: ff7VrZEWbnc7ijFL5H2QQ
+  card_id: ClByLZK20LoEctDv73JN2
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 8gd4gI5Kx4S1eWHAUSxD6
+  card_id: 04obHiED5X6lh-ecpNpm_
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: J3jgrXLG_LMyS6P5OERUA
+  card_id: VuBcsHVuDHuMaXIBTjL4l
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: v5o7bu_9hj4fq2-AjariF
+  card_id: MoFx2bsVXDYtZVwaKFXyW
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

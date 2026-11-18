@@ -1,0 +1,7 @@
+name: Escalations
+entity_id: DhiLdWsEWieVmhBU1NfPT
+slug: escalations
+parent_id: CtxBWEeq5Ti4h-aZSicbb
+serdes/meta:
+- model: Collection
+is_remote_synced: true

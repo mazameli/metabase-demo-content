@@ -1,0 +1,61 @@
+name: Acquisition health check
+description: Acquisition health check for Marketing & Growth.
+entity_id: maCnhfKhayApg1cy1OFqc
+creator_id: maz@metabase.com
+collection_id: KuKyXkhzzqANi2yI6vFyQ
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 4Me8steZNZ6K_Ao-cMbW7
+  card_id: drvK0Anr1GhENySjkRZPW
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 2Nx-P-KVdGs1lhU6hveYq
+  card_id: Tt3m-zgKjyeqcFoU2USit
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Oo1ne6BOsE4VgBmZexh8K
+  card_id: LbolCg0eTbdpYZjnGRLnM
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: lIuNv_-ixstvztCac49jU
+  card_id: wzvZdtHKq0nc7rOMoCoIv
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: vyJx38xk6P7TBGJXzuTdY
+  card_id: q6SHzOiuqNsF4fO-T6-tq
+  row: 9
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

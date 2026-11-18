@@ -1,0 +1,41 @@
+name: Campaigns weekly review
+description: Campaigns weekly review for Marketing & Growth.
+entity_id: mOxshbhuiFYz39xesDBUD
+creator_id: maz@metabase.com
+collection_id: M7_OkDQBFje8HwAW5OptM
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: pJss8SuBhdsoJDovfB8VE
+  card_id: hjkus8wnuiGgDjFYxrGyR
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: SZupV5eN6XkPsP8G_c02d
+  card_id: 2qxILmZaE8OHh15LcDbt7
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: hvBgKy7ZF0dQtDlljAG49
+  card_id: TomL4tQQFcsUHmsYor252
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

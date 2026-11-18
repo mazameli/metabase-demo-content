@@ -1,0 +1,71 @@
+name: Quarterly business review monthly report
+description: Quarterly business review monthly report for Company-wide.
+entity_id: KrTqDM5GjDiKgojlXEw_L
+creator_id: maz@metabase.com
+collection_id: 9nMBsk7FToMcQ9dBQgP9O
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: JA7wDj5Cp6iWgvR9pxCiu
+  card_id: OlFtoTK5ucj-hNWQiIym9
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: XwB1aBHe5cD7fw_-2Dm3o
+  card_id: 37BDaqX1sgFEYki6YdTmb
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Ti8pWivXu6v6ABTOWQ3iU
+  card_id: tD0uXSropE9Sg3EhYcxeH
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ixNz1x5mmGm36kjGChU3c
+  card_id: 4qm6AXsyC9Wy4K02TOVNx
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: nrcaQIaqejBn2yxzI5zFl
+  card_id: E4GoNktMWTigK-6hfw0LJ
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: NRyqZ6jOtlComzfqFWHvN
+  card_id: 7uNR46mxrj1FNlGBIS3pP
+  row: 9
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

@@ -1,0 +1,32 @@
+name: Records by source system
+entity_id: fGv3jFfv3UBYZgZJOA0Zc
+creator_id: maz@metabase.com
+display: row
+collection_id: 1PhcnUFFp-lxNC_kheqGx
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - EVENT
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

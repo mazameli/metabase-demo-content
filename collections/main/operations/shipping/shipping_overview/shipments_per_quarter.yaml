@@ -1,0 +1,34 @@
+name: Shipments per quarter
+entity_id: Ohv6FjWKs6b9YDkdOC_oe
+creator_id: maz@metabase.com
+display: area
+collection_id: 5FrOnPCEowY6klaYXCCqv
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - ORDERS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: I7ditCjCBP94NjDF8uG5R
+type: question

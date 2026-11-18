@@ -1,0 +1,41 @@
+name: Experiment platform health check
+description: Experiment platform health check for Data.
+entity_id: gPWiC_ss-nOYVQp76zB6d
+creator_id: maz@metabase.com
+collection_id: er7xcC3yaj7lJ3fzcxu4l
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: FzxaU_qeUSQKIG-plEYgl
+  card_id: MBTf5v5OUVUg7wK3gPA3X
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: mEyzJaQ54EqKdgoNFrdiD
+  card_id: B-8ysnAORVmbk16uhBRyC
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: JGYB6jaOwEt5AhqVhVQAs
+  card_id: 7Z0ckIeCCzjd4qgSy_JHy
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

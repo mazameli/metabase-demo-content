@@ -1,0 +1,51 @@
+name: Retention trends
+description: Retention trends for Product.
+entity_id: 3E4qgI3H00j1FewiRwyf9
+creator_id: maz@metabase.com
+collection_id: 5j-m2jWvt0Y62vQFMViYN
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: LlPI2_74Ytuj8qw7sXBby
+  card_id: JXDxSB2wcexLkFW0WcC55
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: PhJb4bnVWrAw7Hx25YlX5
+  card_id: krpGuLmNAcmhzV7mCWqJh
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 1sfXr07CQ3v1fyeDdtuQ6
+  card_id: nmOPDtBMZWUmLN317jKYB
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: zNqatGaZ6cd_0CrL9S7jy
+  card_id: BJLb3kat7S9wuNL8dXZe3
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

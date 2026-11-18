@@ -1,0 +1,41 @@
+name: Product feedback weekly review
+description: Product feedback weekly review for Product.
+entity_id: hNkCFkmHUWFVnHhE5rl8v
+creator_id: maz@metabase.com
+collection_id: YsouTgbXg8YFNaHn8pL2n
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: Wo4zUgfuBcCWABa6Ilycd
+  card_id: s6bn3ed9fpzYhUnLNBbVG
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: -xeIDsQJHYyBFoYKx7IaW
+  card_id: 930K66ceOksw2DmbDcY4x
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: yKKg3VavG5JkMOj2zC_Cv
+  card_id: AkbAVPuOO-N4kyW-z_4ec
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

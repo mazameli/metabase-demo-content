@@ -1,0 +1,34 @@
+name: Records processed per month
+entity_id: s913Jvt0Vchzcn6QJ0tsO
+creator_id: maz@metabase.com
+display: bar
+collection_id: 9fvO6AcuTwl6B4XGmXBNd
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: month
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - CANCELED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 6PZzLs26VAnQ98MMHE84N
+type: question

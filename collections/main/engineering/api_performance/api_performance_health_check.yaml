@@ -1,0 +1,51 @@
+name: API performance health check
+description: API performance health check for Engineering.
+entity_id: WJSLhKKUQZL3NLy1bzbSf
+creator_id: maz@metabase.com
+collection_id: QaaoIRo50fxVjHpl96Q0h
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 8R6j4nbmfsT3XJpq0ymnO
+  card_id: 2fGFa3lAJpycUC6Rjre7-
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: aeqawDKDZD7QxFvN5UmBp
+  card_id: QhHZJcBsIIPS3rB141u_d
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: z_gPMjh6FpNqsAT1x81gV
+  card_id: XyfpNUZQIxylzGaFQox5P
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: XCJ3wIxnUZjUj67YQck6n
+  card_id: HqHXK1ub2E44gHfUgJqhm
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

@@ -1,0 +1,40 @@
+name: Top 10 roles by applicants
+entity_id: Z7wATM0lWmxjVDKxaqhL0
+creator_id: maz@metabase.com
+display: row
+collection_id: ovLpJLcKeLOdQozAnJVGh
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: beb8490c-c38f-4dee-ad4c-4e65f0c29b7e
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - PEOPLE
+        - CITY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - beb8490c-c38f-4dee-ad4c-4e65f0c29b7e
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: nDlCQY0jHhTwx0UZFEQQu
+type: question

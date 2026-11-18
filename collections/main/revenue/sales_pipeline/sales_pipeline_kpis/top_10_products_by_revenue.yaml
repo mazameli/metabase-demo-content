@@ -1,0 +1,40 @@
+name: Top 10 products by revenue
+entity_id: QzUWCJZrhKQnJOg7btAw5
+creator_id: maz@metabase.com
+display: row
+collection_id: eyD3-4zcC-MEdrmi5H8S_
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 72a6fcc3-5bf0-45a3-9a89-8f003044a409
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - COUNTRY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 72a6fcc3-5bf0-45a3-9a89-8f003044a409
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: Lunyv4YJoNl6u5YnqK9ZS
+type: question

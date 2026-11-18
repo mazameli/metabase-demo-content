@@ -1,0 +1,25 @@
+name: CSAT
+entity_id: l44ZUudbSAQ6KdnwMQQJ7
+creator_id: maz@metabase.com
+display: scalar
+collection_id: RR-k1MNEW_tKlRZKjpodO
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: Pt3Q0JlGEFsjveh81r4ng
+type: question

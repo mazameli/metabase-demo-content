@@ -1,0 +1,71 @@
+name: Company KPIs weekly review
+description: Company KPIs weekly review for Company-wide.
+entity_id: UGdre4bbLdTgdvxC9bmsD
+creator_id: maz@metabase.com
+collection_id: 4VICIIBUweuaKk9ivR-BF
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: vVbspNMnuEt9MtESSjUSc
+  card_id: o65xfyT_vj0lqjzoWl7dr
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: roTvGz3Yfw78ro9UEt8kV
+  card_id: L4MiVOb6ysudlxqhFP6nO
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ImWOJbLw9uZ1zRJEU57ns
+  card_id: QXtdpPKFbE70oSf4yS4hS
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: X0cGxJZZy0SMeiMCFdDJc
+  card_id: tpfaMwJoZCFgX70nV_ngP
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: K7epyZ58LJR-ogaoxLaUg
+  card_id: QTVvRz5wtNa6f3u1PfbAZ
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: _7lyTWhqdeNUbZVQLRPVq
+  card_id: zYUW2iiwcWigsq89CPBEb
+  row: 12
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

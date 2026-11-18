@@ -1,0 +1,7 @@
+name: Renewals
+entity_id: jYRp7P3FTcqt6glZKBEGi
+slug: renewals
+parent_id: YEU0LhbQunTif7gnLxzwK
+serdes/meta:
+- model: Collection
+is_remote_synced: true

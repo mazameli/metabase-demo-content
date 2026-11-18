@@ -1,0 +1,52 @@
+name: Top 10 regions
+entity_id: YbiEd0A97Gt8k9kUM-Wc1
+creator_id: maz@metabase.com
+display: bar
+collection_id: jYRp7P3FTcqt6glZKBEGi
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - lib/uuid: cd613cb3-eb73-4a7c-9c8b-41f4660bf772
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - TOTAL
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - TITLE
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - cd613cb3-eb73-4a7c-9c8b-41f4660bf772
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: kwmXv50tuP7--C3lKr3vH
+type: question

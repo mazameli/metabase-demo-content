@@ -1,0 +1,34 @@
+name: Bookings per quarter
+entity_id: lMrtrvVve7hPphLvIyycd
+creator_id: maz@metabase.com
+display: bar
+collection_id: Gsgb1tZseeNWzTaZdw3Sg
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - INVOICES
+        - DATE_RECEIVED
+    source-table:
+    - Sample Database
+    - null
+    - INVOICES
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 7wY8WTg5SSWcaR65cUkGU
+type: question

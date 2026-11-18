@@ -1,0 +1,33 @@
+name: Feedback by sentiment
+entity_id: 5U1F1t1ssNQi6lGE6Vuqx
+creator_id: maz@metabase.com
+display: pie
+collection_id: YUOagFebfp1FaPKuHxTby
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - BUTTON_LABEL
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: z_LuE6NmffUZ8CPQVlC-r
+type: question

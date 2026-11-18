@@ -1,0 +1,7 @@
+name: Compensation
+entity_id: ZTM_NNstZLz-qa_sZxnUC
+slug: compensation
+parent_id: QGIfKP1yGGXR__wUD5Nh6
+serdes/meta:
+- model: Collection
+is_remote_synced: true

@@ -1,0 +1,7 @@
+name: Supply chain
+entity_id: HIxZAz8FPw1pugfW_nKdA
+slug: supply_chain
+parent_id: C_gWzciDbiEO-FvhHLM0y
+serdes/meta:
+- model: Collection
+is_remote_synced: true

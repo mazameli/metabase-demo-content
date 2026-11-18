@@ -1,0 +1,7 @@
+name: People
+description: Official people dashboards and questions.
+entity_id: QGIfKP1yGGXR__wUD5Nh6
+slug: people
+serdes/meta:
+- model: Collection
+is_remote_synced: true

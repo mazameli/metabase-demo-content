@@ -1,0 +1,51 @@
+name: Product feedback health check
+description: Product feedback health check for Product.
+entity_id: Lc6NRGYT4NwDswqDruT0D
+creator_id: maz@metabase.com
+collection_id: YsouTgbXg8YFNaHn8pL2n
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 0BRCR80wkoiv7AacDquPu
+  card_id: WtblZI8EDZcB72vmfwF8C
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: CdKftldDlM64BBb6DfszC
+  card_id: Vy5ILYEY6Sp0cWIwIOnWg
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: DGNlFUsKNFBImJ8TEEMsa
+  card_id: F4uQvIor2Lz8iVfeQ0kzl
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: T6BOFafU7QLt6jARZh6n9
+  card_id: V8oo1bHTuCj7vnzD_t8Ar
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

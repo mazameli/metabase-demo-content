@@ -1,0 +1,71 @@
+name: Exec weekly monthly report
+description: Exec weekly monthly report for Company-wide.
+entity_id: EOdTmjMVaeSYnUVLhIEB4
+creator_id: maz@metabase.com
+collection_id: Aqrsu8sW5zlt2_hknJYzJ
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 5Qyh_4eC_cSG-eTYxUHBK
+  card_id: WJ3JSWkLka-jdPILqWLd_
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: HDZqvNOXXzpl6GuhhNq7f
+  card_id: 9zAM252sgAGJ5c6lBCfpv
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: yOqY9qfG6Q38c9Du07wZu
+  card_id: Xo8oSJ5BzQUb20sPDkNVg
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: iMBo8o1sRoLPSKHOXJvQm
+  card_id: Z6gRwEaZEdP85ZLbbMc6X
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: f--xBYhEOKVTxGfDjn29p
+  card_id: mJwxoSQcj-4UbVssZ_1JV
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: mSLExAGDXHSgCiFG6mwzn
+  card_id: FQSbiX-ZZTaH81DO9cLr5
+  row: 12
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

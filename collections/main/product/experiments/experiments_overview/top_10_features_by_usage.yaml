@@ -1,0 +1,40 @@
+name: Top 10 features by usage
+entity_id: BQQ_GlQu65Zpu43QOqgsF
+creator_id: maz@metabase.com
+display: row
+collection_id: -Zsxm2Ate8etJL3HENxh9
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 443b3766-3eb6-498d-ac52-b470903eddf4
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - COUNTRY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 443b3766-3eb6-498d-ac52-b470903eddf4
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 8Qcn_EGMnpLf1nsG-wO9X
+type: question

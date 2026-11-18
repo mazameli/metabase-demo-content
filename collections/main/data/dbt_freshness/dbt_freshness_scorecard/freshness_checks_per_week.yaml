@@ -1,0 +1,34 @@
+name: Freshness checks per week
+entity_id: 2yd6VlJh1gv8klmsG5V25
+creator_id: maz@metabase.com
+display: bar
+collection_id: fOUsB2EVoUlwj2nJPtj45
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: week
+      - - Sample Database
+        - null
+        - INVOICES
+        - DATE_RECEIVED
+    source-table:
+    - Sample Database
+    - null
+    - INVOICES
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 6Bzoo807oBXLyKtuj3CVf
+type: question

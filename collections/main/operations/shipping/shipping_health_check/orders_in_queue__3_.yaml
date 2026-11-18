@@ -1,0 +1,25 @@
+name: Orders in queue (3)
+entity_id: yK0FimhbzNGwBNtNy-qah
+creator_id: maz@metabase.com
+display: scalar
+collection_id: 5FrOnPCEowY6klaYXCCqv
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: TkltgQJiQSHgKMPyS-xAP
+type: question

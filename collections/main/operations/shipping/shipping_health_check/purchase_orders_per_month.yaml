@@ -1,0 +1,41 @@
+name: Purchase orders per month
+entity_id: s9I2krehT9gYjAxlXKt7H
+creator_id: maz@metabase.com
+display: bar
+collection_id: 5FrOnPCEowY6klaYXCCqv
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - DISCOUNT
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: month
+      - - Sample Database
+        - null
+        - ORDERS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: TkltgQJiQSHgKMPyS-xAP
+type: question

@@ -1,0 +1,44 @@
+name: Top 10 regions
+entity_id: 0HXUltgP6XUscF4YUm3LR
+creator_id: maz@metabase.com
+display: row
+collection_id: q9NRusZ7d18UqDtxfMN33
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 91934dc7-9f81-4bd5-b29f-86bb2db661bf
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - VENDOR
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 91934dc7-9f81-4bd5-b29f-86bb2db661bf
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

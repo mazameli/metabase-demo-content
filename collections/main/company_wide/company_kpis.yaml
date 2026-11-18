@@ -1,0 +1,7 @@
+name: Company KPIs
+entity_id: 4VICIIBUweuaKk9ivR-BF
+slug: company_kpis
+parent_id: DrjG5jLLk6rywbRUupHJQ
+serdes/meta:
+- model: Collection
+is_remote_synced: true

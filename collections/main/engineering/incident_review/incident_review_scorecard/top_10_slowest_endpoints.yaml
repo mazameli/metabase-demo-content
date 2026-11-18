@@ -1,0 +1,40 @@
+name: Top 10 slowest endpoints
+entity_id: jg8l8luvdIlCJnqH6FylB
+creator_id: maz@metabase.com
+display: row
+collection_id: c9edz2QnkdL-Zfb8sAUUR
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: adc33d65-41c9-479a-bb1b-809845f5971f
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - PAGE_URL
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - adc33d65-41c9-479a-bb1b-809845f5971f
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 6et8cFVq7jWUhMs-d5Wcz
+type: question

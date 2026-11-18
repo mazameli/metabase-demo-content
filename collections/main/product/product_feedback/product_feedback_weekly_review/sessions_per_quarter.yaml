@@ -1,0 +1,34 @@
+name: Sessions per quarter
+entity_id: 930K66ceOksw2DmbDcY4x
+creator_id: maz@metabase.com
+display: line
+collection_id: YsouTgbXg8YFNaHn8pL2n
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - REVIEWS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - REVIEWS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: hNkCFkmHUWFVnHhE5rl8v
+type: question

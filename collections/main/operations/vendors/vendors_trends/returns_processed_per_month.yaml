@@ -1,0 +1,34 @@
+name: Returns processed per month
+entity_id: fem2n7ziQeGEtAS-jKfeW
+creator_id: maz@metabase.com
+display: area
+collection_id: Bo8wrNxY5faz2nN3FBEiu
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: month
+      - - Sample Database
+        - null
+        - ORDERS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: _BH0NERMrmvC8CYV-DUk-
+type: question

@@ -1,0 +1,51 @@
+name: Fulfillment scorecard
+description: Fulfillment scorecard for Operations.
+entity_id: TianKsbuWzY4AAo07oSsd
+creator_id: maz@metabase.com
+collection_id: ALJMZdmLOJeAf9MxY4qii
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: hFiMUzcBQLv6xLw6GHh-J
+  card_id: TVv-HacOEhGVIxlfWmzap
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: qYoyUJ0epZsWaki7J2rM4
+  card_id: n3sS29GG4KJJBDq8kyG8k
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ZO3aNKMyEDLzY2h4s15r2
+  card_id: sASw3XyRojcF54eQLgJNk
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ZNUkqcUppqDxym_nzNQou
+  card_id: Gk8c65EALUh3a61gvZuf3
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

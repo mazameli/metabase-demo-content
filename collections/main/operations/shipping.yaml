@@ -1,0 +1,7 @@
+name: Shipping
+entity_id: 5FrOnPCEowY6klaYXCCqv
+slug: shipping
+parent_id: C_gWzciDbiEO-FvhHLM0y
+serdes/meta:
+- model: Collection
+is_remote_synced: true

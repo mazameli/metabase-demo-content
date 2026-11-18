@@ -1,0 +1,25 @@
+name: ARR
+entity_id: LxDiV48R6Sc0bTyYLniAB
+creator_id: maz@metabase.com
+display: scalar
+collection_id: ILY2ff1QzP4W_H3oetne9
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: YheuQwMb_xX-aNu4kw_fh
+type: question

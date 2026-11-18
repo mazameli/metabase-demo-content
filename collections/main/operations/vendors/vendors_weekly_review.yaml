@@ -1,0 +1,51 @@
+name: Vendors weekly review
+description: Vendors weekly review for Operations.
+entity_id: G-W5eZjRP_Qf-HkZR0k8T
+creator_id: maz@metabase.com
+collection_id: Bo8wrNxY5faz2nN3FBEiu
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: cA2S_hcavzNvPq2IuYkpn
+  card_id: bUvxFRu8ud_3QZPPCjZmo
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: at4CPEXa2vtfGn4L8ua41
+  card_id: XmPPPBHwrqE2q1eEODyvE
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: xbC_t16Q5iqxwlVg83Lfd
+  card_id: HSSPsv5fsuPgQbKA2WOJJ
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: mxqV-vOwHTebZhAeTc9gR
+  card_id: dmAL_7I5_tcmXknpb54iJ
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

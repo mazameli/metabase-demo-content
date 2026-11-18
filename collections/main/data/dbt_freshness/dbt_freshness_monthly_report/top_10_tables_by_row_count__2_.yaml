@@ -1,0 +1,40 @@
+name: Top 10 tables by row count (2)
+entity_id: Y93Iu4dsQp19gP_T_zJw3
+creator_id: maz@metabase.com
+display: row
+collection_id: fOUsB2EVoUlwj2nJPtj45
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 2fbec8f2-da3a-458b-b087-0c63ab384f65
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - PAGE_URL
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 2fbec8f2-da3a-458b-b087-0c63ab384f65
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: bzx1dJsNaXFsNGbkw4k96
+type: question

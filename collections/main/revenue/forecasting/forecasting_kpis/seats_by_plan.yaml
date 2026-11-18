@@ -1,0 +1,45 @@
+name: Seats by plan
+entity_id: 3X_lRliH4yRJYlfK5hNL1
+creator_id: maz@metabase.com
+display: bar
+collection_id: zHtE8X-aj6mc25-Q3htGV
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - ORDERS
+          - QUANTITY
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - CATEGORY
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 47fxBk6yw60hQJy31yfUY
+type: question

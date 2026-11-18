@@ -1,0 +1,7 @@
+name: Fulfillment
+entity_id: ALJMZdmLOJeAf9MxY4qii
+slug: fulfillment
+parent_id: C_gWzciDbiEO-FvhHLM0y
+serdes/meta:
+- model: Collection
+is_remote_synced: true

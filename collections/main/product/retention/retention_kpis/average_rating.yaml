@@ -1,0 +1,32 @@
+name: Average rating
+entity_id: lhQxER44NEI5jRInrl7wH
+creator_id: maz@metabase.com
+display: scalar
+collection_id: 5j-m2jWvt0Y62vQFMViYN
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - FEEDBACK
+          - RATING
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: RyyQyZ2olqBNYHEiMv_hm
+type: question

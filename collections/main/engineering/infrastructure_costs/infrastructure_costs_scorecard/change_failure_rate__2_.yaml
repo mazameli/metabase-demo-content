@@ -1,0 +1,25 @@
+name: Change failure rate (2)
+entity_id: f_ebi3ePeMxik47WSEre4
+creator_id: maz@metabase.com
+display: scalar
+collection_id: 8DjMjHB5GRyF9OQuhWySE
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 1CHCpZ6IWsl1DAengLD2j
+type: question

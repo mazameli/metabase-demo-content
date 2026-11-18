@@ -1,0 +1,7 @@
+name: Deploys & releases
+entity_id: 0AG-N_qYvk86C0L501Efh
+slug: deploys___releases
+parent_id: 80og4wIn1PuLjiWIxR_JQ
+serdes/meta:
+- model: Collection
+is_remote_synced: true

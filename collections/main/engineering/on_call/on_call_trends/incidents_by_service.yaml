@@ -1,0 +1,38 @@
+name: Incidents by service
+entity_id: RguZVNol0-kloAI8vPsD_
+creator_id: maz@metabase.com
+display: row
+collection_id: Z9Wgrc6VbFrKp3m0AqpYV
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - CATEGORY
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: Zg4f7WQO1pOmvL8Ov0D7n
+type: question

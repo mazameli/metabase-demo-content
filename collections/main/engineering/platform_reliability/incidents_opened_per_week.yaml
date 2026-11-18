@@ -1,0 +1,33 @@
+name: Incidents opened per week
+entity_id: m-aq9BbnOCCfL1xpsz4_6
+creator_id: maz@metabase.com
+display: bar
+collection_id: Y33z2GReQX5iu6XUev5jT
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: week
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - DATE_RECEIVED
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

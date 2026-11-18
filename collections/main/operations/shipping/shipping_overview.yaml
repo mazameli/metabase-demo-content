@@ -1,0 +1,71 @@
+name: Shipping overview
+description: Shipping overview for Operations.
+entity_id: I7ditCjCBP94NjDF8uG5R
+creator_id: maz@metabase.com
+collection_id: 5FrOnPCEowY6klaYXCCqv
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 3uBlGI3viwpobP5POOol4
+  card_id: fH3bWnUwf8CUYF83w3hVW
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: eJYFFOMggZuur1W4bnqFL
+  card_id: rKwC6-OwYuE2tmA3bSwhk
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: PKh3aaFrcvUarIJB8VNG4
+  card_id: e8d-bRnv2obA89c1w0xbQ
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: fK5uODVeU9kkLUGO1MKky
+  card_id: _hj4ehOpzXQCTM-7c7DfB
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: xLG6TIdlLXNHlSJ2moz_l
+  card_id: Ohv6FjWKs6b9YDkdOC_oe
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ART1VG4yo0GnjyyEHEMh0
+  card_id: aG3JgwtjD0gUPXn-ctxzx
+  row: 9
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

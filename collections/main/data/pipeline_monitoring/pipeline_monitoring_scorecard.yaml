@@ -1,0 +1,41 @@
+name: Pipeline monitoring scorecard
+description: Pipeline monitoring scorecard for Data.
+entity_id: cvwmcKxgRFGqbxiBYbhwD
+creator_id: maz@metabase.com
+collection_id: 9fvO6AcuTwl6B4XGmXBNd
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: dFgR9EjVpRiFQ2TucS12V
+  card_id: 09KE0dzv-_gdtE9YjzcR6
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: py4zOqTFGSCOBit8vjz9S
+  card_id: dIVPy0L2E4TyDhq4w5ND0
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: pLzaYovahxUfMlOb0_fb4
+  card_id: -cp_C_sC9K5ZO6uKLU83I
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

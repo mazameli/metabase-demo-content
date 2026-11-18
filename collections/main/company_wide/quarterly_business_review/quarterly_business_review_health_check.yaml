@@ -1,0 +1,41 @@
+name: Quarterly business review health check
+description: Quarterly business review health check for Company-wide.
+entity_id: oRHUMNQa38zG-VaFLxz_k
+creator_id: maz@metabase.com
+collection_id: 9nMBsk7FToMcQ9dBQgP9O
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: WTn8UsprgshAOAD98dPPh
+  card_id: fFdsqw9aM4YhE1h-CyREy
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ToHmhwWhbtgXQy0GXNmda
+  card_id: WlRVZgwqxlqrTC40ozHdd
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 9zxizMDiAYlyAWN2iDlHw
+  card_id: qcvyepPdcmdkh4CdaiODz
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

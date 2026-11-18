@@ -1,0 +1,7 @@
+name: Onboarding
+entity_id: rocnJc6RSLQ1K6TutzOR6
+slug: onboarding
+parent_id: QGIfKP1yGGXR__wUD5Nh6
+serdes/meta:
+- model: Collection
+is_remote_synced: true

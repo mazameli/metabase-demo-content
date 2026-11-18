@@ -1,0 +1,7 @@
+name: Exec weekly
+entity_id: Aqrsu8sW5zlt2_hknJYzJ
+slug: exec_weekly
+parent_id: DrjG5jLLk6rywbRUupHJQ
+serdes/meta:
+- model: Collection
+is_remote_synced: true

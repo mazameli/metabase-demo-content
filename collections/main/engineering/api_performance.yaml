@@ -1,0 +1,7 @@
+name: API performance
+entity_id: QaaoIRo50fxVjHpl96Q0h
+slug: api_performance
+parent_id: 80og4wIn1PuLjiWIxR_JQ
+serdes/meta:
+- model: Collection
+is_remote_synced: true

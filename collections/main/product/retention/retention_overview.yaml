@@ -1,0 +1,41 @@
+name: Retention overview
+description: Retention overview for Product.
+entity_id: wbWvnsOwirwfK-opE7_gl
+creator_id: maz@metabase.com
+collection_id: 5j-m2jWvt0Y62vQFMViYN
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: sLgfwsP79GA-ZQkCzzYbY
+  card_id: HloXPawWiL2DjFt5VdfOd
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Cb-ok99I-GIqA4n6s4wkK
+  card_id: 5o_81WwP1qO8bqtcY11To
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: rjFwPyBSdfAc-3a-o16rh
+  card_id: oRLw_vQEw0EEylBXtLVJc
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

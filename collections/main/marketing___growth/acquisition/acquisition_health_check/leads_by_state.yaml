@@ -1,0 +1,35 @@
+name: Leads by state
+entity_id: q6SHzOiuqNsF4fO-T6-tq
+creator_id: maz@metabase.com
+display: map
+collection_id: KuKyXkhzzqANi2yI6vFyQ
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - PEOPLE
+        - STATE
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings:
+  map.region: us_states
+  map.type: region
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: maCnhfKhayApg1cy1OFqc
+type: question

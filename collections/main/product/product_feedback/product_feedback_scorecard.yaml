@@ -1,0 +1,61 @@
+name: Product feedback scorecard
+description: Product feedback scorecard for Product.
+entity_id: 64nUaxAgzD6fddCOw2MZg
+creator_id: maz@metabase.com
+collection_id: YsouTgbXg8YFNaHn8pL2n
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: xFIo7PE0fXxOcSxUiasNo
+  card_id: o_5xPWICRuE5lJngr0Rf-
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Nt8TK_RYtG44wAPbPLTk0
+  card_id: DK8bO9TlJVnEPbP-d4CEj
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: AIem2vB64OgGGsz4lkCrS
+  card_id: scrmvQwXZ84y4_xEzDsDb
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: fOrNvnXp3RgV30z-2HFRF
+  card_id: xfRxOwVESa5CjDGLkpXPY
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: XKwUReG2tZTFVOsz0C3CR
+  card_id: lldmKkuiCxplKtSJ6ppCR
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

@@ -1,0 +1,51 @@
+name: Bookings deep dive
+description: Bookings deep dive for Revenue.
+entity_id: ajCMQfHqW2cjEuoEJ_73y
+creator_id: maz@metabase.com
+collection_id: _0KJVycShz4o6-K69Xdlu
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: qDbFlpxj1AqQmSn8uCHyd
+  card_id: MMWv63fM0WCt1rvR99yA4
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: W1-kntVPO5HIE1o4K6Z-U
+  card_id: dOrmlqdSMirTRSyY4GiQ2
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: qep_-1oEDpkfCG5d1vntz
+  card_id: AEX-9JSZKZughBTQduocP
+  row: 13
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ZaibSPzgCKNej7mez4z_S
+  card_id: EBSvo4bphn1z9bM4Dc-H1
+  row: 20
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

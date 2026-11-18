@@ -1,0 +1,25 @@
+name: Avg freshness score
+entity_id: rV2V9xVXO5EXfg-azw-j0
+creator_id: maz@metabase.com
+display: scalar
+collection_id: fOUsB2EVoUlwj2nJPtj45
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 51CkJvZzmfOQEFrezlxuy
+type: question

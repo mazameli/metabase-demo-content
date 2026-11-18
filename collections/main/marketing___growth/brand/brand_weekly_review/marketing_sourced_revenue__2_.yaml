@@ -1,0 +1,25 @@
+name: Marketing-sourced revenue (2)
+entity_id: 4EEN_X6kT3FEmEJ-0bPlv
+creator_id: maz@metabase.com
+display: scalar
+collection_id: EbYWCwLkCdBt2rtNBXZl2
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: wlq-yr77rUpTOiaTYVQsw
+type: question

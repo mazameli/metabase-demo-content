@@ -1,0 +1,62 @@
+name: Recent escalations
+entity_id: Z_qtT8xVNnte2PdsyXpPl
+creator_id: maz@metabase.com
+display: table
+collection_id: Hr_aMa43fUyOojw8bao9i
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - fields:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - DATE_RECEIVED
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - EMAIL
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - RATING_MAPPED
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - BODY
+    limit: 25
+    order-by:
+    - - desc
+      - {}
+      - - field
+        - base-type: type/DateTime
+          effective-type: type/DateTime
+        - - Sample Database
+          - null
+          - FEEDBACK
+          - DATE_RECEIVED
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: R39EUFIp3iaH2Wgnsl801
+type: question

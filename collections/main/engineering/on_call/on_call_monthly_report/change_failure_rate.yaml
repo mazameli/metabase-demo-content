@@ -1,0 +1,36 @@
+name: Change failure rate
+entity_id: dzn3Z2O3BHKagpol30vZn
+creator_id: maz@metabase.com
+display: scalar
+collection_id: Z9Wgrc6VbFrKp3m0AqpYV
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    filters:
+    - - =
+      - {}
+      - - field
+        - base-type: type/Boolean
+          effective-type: type/Boolean
+        - - Sample Database
+          - null
+          - ACCOUNTS
+          - ACTIVE_SUBSCRIPTION
+      - true
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 2goWR2o93tkFkEPiakiHM
+type: question

@@ -1,0 +1,51 @@
+name: Product feedback trends
+description: Product feedback trends for Product.
+entity_id: oLZoY_bpKyE69fmoMv-LU
+creator_id: maz@metabase.com
+collection_id: YsouTgbXg8YFNaHn8pL2n
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: kTgzEgu2DiyX1fpCKjxt4
+  card_id: aDsY9FvUv-8HGpe-90ZpS
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: DzXERqRJqPmLn6RvUMTJJ
+  card_id: hJh_hBVVk6o6Jq0XPIKY7
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ISCF6xvwPXj_1NJPX2OtS
+  card_id: Dvtzt_uBZU_QNbJC5X8jY
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: nNnlqRB3zIg5TrHWql8hQ
+  card_id: vqlNiv6syMmoKfjeSTTye
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

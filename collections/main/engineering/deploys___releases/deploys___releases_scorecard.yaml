@@ -1,0 +1,51 @@
+name: Deploys & releases scorecard
+description: Deploys & releases scorecard for Engineering.
+entity_id: m2t3EEYH9wamtd5S87xMV
+creator_id: maz@metabase.com
+collection_id: 0AG-N_qYvk86C0L501Efh
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: K_g7pjj267M0WeB1KGTbK
+  card_id: bB_8HbPkH1qAp3PzwblDD
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: tx58W9eZEVfEEmhRGPIDf
+  card_id: qlwrPht4PWJyDi6WdV6qn
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: uiMfd8NupK9OZ4bnQiPLT
+  card_id: WvKn0hRcpBCp8ZhdF8Msi
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: FBZFFeV-UgGGZqsvFDqPp
+  card_id: 7PB5asifVFmBZGTteMNlH
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

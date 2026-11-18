@@ -1,0 +1,61 @@
+name: Escalations health check
+description: Escalations health check for Success Engineering.
+entity_id: WS_fxZfX3i3Vtlzt3sxwS
+creator_id: maz@metabase.com
+collection_id: DhiLdWsEWieVmhBU1NfPT
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: jjN6DzsIy-SC0uTPoZUUB
+  card_id: pHsv42R43fGD5kuybyge9
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: FBCqp9LFuPzf0q_382RhA
+  card_id: jA-VxqDZKUf8z_DGBbnH4
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: C1FRKl6EAxzI7ukg5gHqR
+  card_id: UYWP8dpF1_HnVz6fVeSN8
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: VxUf_U55FFfWEFvbSd3q2
+  card_id: nlIV4390AVtAZlEMKIMBZ
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: eyoxSbY5eY43Hm8vOzp0i
+  card_id: IyhwQwDlwF9x9mpm7OhyU
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

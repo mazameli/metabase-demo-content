@@ -1,0 +1,71 @@
+name: Inventory weekly review
+description: Inventory weekly review for Operations.
+entity_id: 7Oty1-qTzscPA4v3Qw-rR
+creator_id: maz@metabase.com
+collection_id: iQ9OsRXNefjbnNlVZMNwf
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 9ROfiEMet60ULMnO99UrW
+  card_id: STK2j07TSLd3SvSr-GEHE
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: SszkiVrlyO17vfvUY25IX
+  card_id: 0OKBYZDVOdeCDgxaxeGp6
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: VPOOiFZ6-Ur4qpT8xpuYx
+  card_id: 2C9lnRNbUkZRz9YOqWVNN
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: jbx0vMKW7PP3s6l8HcJTN
+  card_id: Rg_ukc-m4uKvJW7Ff-Sat
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: jv8qRBj1Y722IKGn4ImVQ
+  card_id: m7AEKz9qtlqYrPyp7-M-n
+  row: 9
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: qdCG3cF0JfdFeXGYZf2Tr
+  card_id: yxxKvn3r1B--KqapvuK2d
+  row: 16
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

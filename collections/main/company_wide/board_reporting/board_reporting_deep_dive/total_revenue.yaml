@@ -1,0 +1,36 @@
+name: Total revenue
+entity_id: h5B_CApGVGq2s0o4F6Viq
+creator_id: maz@metabase.com
+display: scalar
+collection_id: Gsgb1tZseeNWzTaZdw3Sg
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    filters:
+    - - =
+      - {}
+      - - field
+        - base-type: type/Boolean
+          effective-type: type/Boolean
+        - - Sample Database
+          - null
+          - ACCOUNTS
+          - ACTIVE_SUBSCRIPTION
+      - true
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 7wY8WTg5SSWcaR65cUkGU
+type: question

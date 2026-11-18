@@ -1,0 +1,61 @@
+name: SEO & content overview
+description: SEO & content overview for Marketing & Growth.
+entity_id: HjwqwT2PId5xs87DY7kIB
+creator_id: maz@metabase.com
+collection_id: KhFgJ8rSBbjkXyt8c3Zk_
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: bXQ3YGMJPxlUhl3oqFsvI
+  card_id: gQgk03DwFhN1am-DH5Hxi
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 4E3AZT8SyExNfliHKmtiw
+  card_id: BM1csozPtdSSZGB-ABGUY
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: oEdNceO_ISXemkS7z2dVj
+  card_id: Ae8KGwL6In_qH_QbytyNl
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ZFzl_bFR2KWmRbJ1t4lRm
+  card_id: W0Zqz526fP4_rPX-FZQRz
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: _o4WywHKyiy3fpGovDkor
+  card_id: Y0QTwvN55GnW7qj4XE7uR
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

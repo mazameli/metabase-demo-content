@@ -1,0 +1,7 @@
+name: Quarterly business review
+entity_id: 9nMBsk7FToMcQ9dBQgP9O
+slug: quarterly_business_review
+parent_id: DrjG5jLLk6rywbRUupHJQ
+serdes/meta:
+- model: Collection
+is_remote_synced: true

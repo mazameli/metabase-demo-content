@@ -1,0 +1,71 @@
+name: Supply chain KPIs
+description: Supply chain KPIs for Operations.
+entity_id: R0pg1XQk55sbfFAu5Rkt5
+creator_id: maz@metabase.com
+collection_id: HIxZAz8FPw1pugfW_nKdA
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: XoI9WBb9ZiOPVdbsQsh5v
+  card_id: uXSnLvvlpTqUkfRppfJsK
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: zGnVCdD3FOjGgDbWT0n1r
+  card_id: LQt7h8SZIxHmWB_HX3aGw
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: sSBCk6FMv14vhgUoVRaFu
+  card_id: d8DEUUesnxkVfuBWLEzAK
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: LXVgETEjRS7hnlhqsDH29
+  card_id: cAIt86HsNwZHnzroiljH6
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 1RUf8aX4lH4tloRuhktHR
+  card_id: YRPZlUcIV2X2pwCNiaVOa
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: PgRopuAFf-Iwc42l_lgq9
+  card_id: Bv19W7PCiVNmUgyjXzOBT
+  row: 9
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

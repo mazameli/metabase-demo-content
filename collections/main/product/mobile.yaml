@@ -1,0 +1,7 @@
+name: Mobile
+entity_id: 5ui3iiHtNiwowNUWN0fSB
+slug: mobile
+parent_id: v5zZh8BYrn8sD9lWFieGs
+serdes/meta:
+- model: Collection
+is_remote_synced: true

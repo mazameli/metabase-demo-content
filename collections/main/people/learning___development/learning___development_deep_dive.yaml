@@ -1,0 +1,71 @@
+name: Learning & development deep dive
+description: Learning & development deep dive for People.
+entity_id: a3edcZzb_VUggpUSHB4FZ
+creator_id: maz@metabase.com
+collection_id: kQwxBmlBg2gkP49IRTXWo
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: Zy2amToRtKBUXcsvHHMIi
+  card_id: D9Xqbj_IJFGa0x6SszHp8
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: iqA99-isckqdEKBPndzH5
+  card_id: GCcUupM8vuQFvzS3Bksws
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: xHONF3mXspNyC6fZka1Ss
+  card_id: VY9s5rp4NvXV4iqkjWYHR
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: dleplPtzgXBxlZcurl7fw
+  card_id: Yl9niRWv7yDB3iJh26jdA
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 0-SPSixDNPDBCEG7QjI8z
+  card_id: wKijzo-i0RC9rtP3Ik3Vh
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: NRrSsZRhTD4mlVGyO0TPP
+  card_id: mUfUSIdbRfh1l9zIJzclz
+  row: 9
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

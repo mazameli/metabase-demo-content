@@ -1,0 +1,40 @@
+name: Top 10 vendors by volume
+entity_id: Z6gRwEaZEdP85ZLbbMc6X
+creator_id: maz@metabase.com
+display: row
+collection_id: Aqrsu8sW5zlt2_hknJYzJ
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 1991d5eb-9bc9-4afa-b7e5-4f0c2d68baa9
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - PEOPLE
+        - CITY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 1991d5eb-9bc9-4afa-b7e5-4f0c2d68baa9
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: EOdTmjMVaeSYnUVLhIEB4
+type: question

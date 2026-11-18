@@ -1,0 +1,31 @@
+name: Net revenue retention
+entity_id: S6IyLSCxLnnvHMl7vC9ET
+creator_id: maz@metabase.com
+display: scalar
+collection_id: _0KJVycShz4o6-K69Xdlu
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - TOTAL
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

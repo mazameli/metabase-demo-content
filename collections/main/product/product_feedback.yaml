@@ -1,0 +1,7 @@
+name: Product feedback
+entity_id: YsouTgbXg8YFNaHn8pL2n
+slug: product_feedback
+parent_id: v5zZh8BYrn8sD9lWFieGs
+serdes/meta:
+- model: Collection
+is_remote_synced: true

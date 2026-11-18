@@ -1,0 +1,51 @@
+name: Expansion overview
+description: Expansion overview for Revenue.
+entity_id: QGOdV1npLhu1O225mHJdS
+creator_id: maz@metabase.com
+collection_id: ILY2ff1QzP4W_H3oetne9
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: SFZnvGLD2vpAif20HluOB
+  card_id: 5ipbMDSaKm-KUa_sWbHhK
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 8u5Q0DZFK3DERwin6LSxL
+  card_id: sv2QD3Aa05rBwJ70ylqRK
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: iwrfmguZwz2Vo53Mfn4Ut
+  card_id: G9pONbh4AqhcicYrBvToo
+  row: 13
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: jtcOGEGM6nlwllqtmkC3B
+  card_id: iegvaiw2JDjdRQ9Xa5pOh
+  row: 20
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

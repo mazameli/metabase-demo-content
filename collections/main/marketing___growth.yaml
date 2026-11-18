@@ -1,0 +1,7 @@
+name: Marketing & Growth
+description: Official marketing & growth dashboards and questions.
+entity_id: rZKzF1tw70I8ySjtB6-8h
+slug: marketing___growth
+serdes/meta:
+- model: Collection
+is_remote_synced: true

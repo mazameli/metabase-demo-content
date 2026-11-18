@@ -1,0 +1,32 @@
+name: Total rows today
+entity_id: 09KE0dzv-_gdtE9YjzcR6
+creator_id: maz@metabase.com
+display: scalar
+collection_id: 9fvO6AcuTwl6B4XGmXBNd
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - ACCOUNTS
+          - SEATS
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: cvwmcKxgRFGqbxiBYbhwD
+type: question

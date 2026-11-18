@@ -1,0 +1,39 @@
+name: Top 10 markets
+entity_id: E_Aw15kAytzNjTmYuUzKr
+creator_id: maz@metabase.com
+display: row
+collection_id: Aqrsu8sW5zlt2_hknJYzJ
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: cd689361-884a-42eb-bc0a-a92bad62429c
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - PEOPLE
+        - CITY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - cd689361-884a-42eb-bc0a-a92bad62429c
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

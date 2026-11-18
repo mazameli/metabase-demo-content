@@ -1,0 +1,7 @@
+name: Onboarding success
+entity_id: QbjlyxPMFe_u2h5EAJMgA
+slug: onboarding_success
+parent_id: CtxBWEeq5Ti4h-aZSicbb
+serdes/meta:
+- model: Collection
+is_remote_synced: true

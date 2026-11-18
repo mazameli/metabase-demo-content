@@ -1,0 +1,45 @@
+name: Top 10 referrers
+entity_id: eXgDXic3v6unY1j7yYlPr
+creator_id: maz@metabase.com
+display: row
+collection_id: KhFgJ8rSBbjkXyt8c3Zk_
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: d7b956ac-1924-4b6a-9088-928e6998c851
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - VENDOR
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - d7b956ac-1924-4b6a-9088-928e6998c851
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: yVxH0W9mOdTmuAufbsvgz
+type: question

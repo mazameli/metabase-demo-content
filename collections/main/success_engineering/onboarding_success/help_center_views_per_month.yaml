@@ -1,0 +1,33 @@
+name: Help center views per month
+entity_id: mBg6ZCAJFmPa7kjie_vc7
+creator_id: maz@metabase.com
+display: bar
+collection_id: QbjlyxPMFe_u2h5EAJMgA
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: month
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - CANCELED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

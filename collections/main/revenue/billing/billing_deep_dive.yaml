@@ -1,0 +1,51 @@
+name: Billing deep dive
+description: Billing deep dive for Revenue.
+entity_id: yrVL_fyE9wxD398tb1r2c
+creator_id: maz@metabase.com
+collection_id: q9NRusZ7d18UqDtxfMN33
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: Z01GoyO-UJUwjTuh3wRp4
+  card_id: hdY--lk1iYRR766JerETP
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: p3W582uPAaDDYbsBY3Bz-
+  card_id: Z-LG6Td5sNN2NiyPaSD5s
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: MfUiFM7Ohj5soGuYvxuD3
+  card_id: zxc09gTapyMnPtjuBCFW8
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: -_kvtTnw5hwlJMWuJdTcO
+  card_id: rw1uWFVkZiLQm7woyAMWh
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

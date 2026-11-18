@@ -1,0 +1,61 @@
+name: On-call monthly report
+description: On-call monthly report for Engineering.
+entity_id: 2goWR2o93tkFkEPiakiHM
+creator_id: maz@metabase.com
+collection_id: Z9Wgrc6VbFrKp3m0AqpYV
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 8578Ixx1agQExNIPlsQAP
+  card_id: dzn3Z2O3BHKagpol30vZn
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: GqscVzs20coZOl9fBWJMq
+  card_id: rCBhXkMRWqbZ9zHesFWab
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: bni42crASQmDngUwsew0A
+  card_id: 5i5ppHY1W7cxZFVsL7CqC
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 5VR-owi1a0SK0cb3v_Yai
+  card_id: cn2Nw6RjaPzeAVeSP6YVn
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: MsIl_uTwgbBIKwj9QAuEE
+  card_id: lWtiDL6nhbI-6dn62Fz0C
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

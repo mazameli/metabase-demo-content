@@ -1,0 +1,71 @@
+name: Expansion monthly report
+description: Expansion monthly report for Revenue.
+entity_id: AN6PDXg_JX5vHfNNWuaXN
+creator_id: maz@metabase.com
+collection_id: ILY2ff1QzP4W_H3oetne9
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: LXxWUiEJnwoYXpWffvvnJ
+  card_id: eDdyrAl07aDDoVFqF8U0x
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: o-j9_GfKbMv8lhq6iU2Ab
+  card_id: nUmh20LnjW63FYdAN0paq
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 9_UdFnsUsoxXUY2jWtxbF
+  card_id: kxRI2SITBylwj0bP1kfEl
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: rwseHlp_fayhbvuVrNuyK
+  card_id: 3gsDHdGHVxZsBYex7XL7C
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: jV1Vdr84DvUxT7QL8CV5J
+  card_id: LnwDyuNJJEIktaEDN15iY
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: mhZ3-_wvWtlS9UuVoxysK
+  card_id: bUOFRfzB4b4NVJrkupmw-
+  row: 9
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

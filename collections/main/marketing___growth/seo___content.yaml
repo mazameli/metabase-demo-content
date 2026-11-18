@@ -1,0 +1,7 @@
+name: SEO & content
+entity_id: KhFgJ8rSBbjkXyt8c3Zk_
+slug: seo___content
+parent_id: rZKzF1tw70I8ySjtB6-8h
+serdes/meta:
+- model: Collection
+is_remote_synced: true

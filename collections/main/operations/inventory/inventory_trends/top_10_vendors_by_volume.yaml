@@ -1,0 +1,45 @@
+name: Top 10 vendors by volume
+entity_id: 3hteHJNdKD64TEthLN-un
+creator_id: maz@metabase.com
+display: row
+collection_id: iQ9OsRXNefjbnNlVZMNwf
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 1c1fa6ff-2804-4958-8d88-001e3cef8f3f
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - VENDOR
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 1c1fa6ff-2804-4958-8d88-001e3cef8f3f
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: JyYs53_OfkLc2EscBoEbn
+type: question

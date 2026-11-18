@@ -1,0 +1,7 @@
+name: Bookings
+entity_id: _0KJVycShz4o6-K69Xdlu
+slug: bookings
+parent_id: YEU0LhbQunTif7gnLxzwK
+serdes/meta:
+- model: Collection
+is_remote_synced: true

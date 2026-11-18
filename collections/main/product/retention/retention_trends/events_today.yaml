@@ -1,0 +1,32 @@
+name: Events today
+entity_id: JXDxSB2wcexLkFW0WcC55
+creator_id: maz@metabase.com
+display: scalar
+collection_id: 5j-m2jWvt0Y62vQFMViYN
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - FEEDBACK
+          - RATING
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 3E4qgI3H00j1FewiRwyf9
+type: question

@@ -1,0 +1,32 @@
+name: Total seats
+entity_id: o65xfyT_vj0lqjzoWl7dr
+creator_id: maz@metabase.com
+display: scalar
+collection_id: 4VICIIBUweuaKk9ivR-BF
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - ACCOUNTS
+          - SEATS
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: UGdre4bbLdTgdvxC9bmsD
+type: question

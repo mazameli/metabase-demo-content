@@ -1,0 +1,71 @@
+name: Campaigns deep dive
+description: Campaigns deep dive for Marketing & Growth.
+entity_id: j53R6p5lP7aqcdvyp3LQG
+creator_id: maz@metabase.com
+collection_id: M7_OkDQBFje8HwAW5OptM
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 6_JPt_QJOhO-kxMb6KGgu
+  card_id: VML07gV-uK5Dso6-5hFBG
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: n3mr-mZ2BhLS0sfo7q2EO
+  card_id: Tt56lwgqr_8nRNkzCiZtV
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: k-iBpAQHsacpMVIORPaiw
+  card_id: xH9-xTtQ7zJznNAhLnwUS
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: lX5wrb3LC0LjguVeElHvD
+  card_id: aTPGgTOr8AJEyDYzGw4y3
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: NI-XRXHbhHOmYwjQjbROt
+  card_id: fbAg7dUUfB3egpkGFqTLm
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: jyyRvn9TBu0ITg02IzJ2p
+  card_id: JcZ0qhYCNwrRPbCp8lw_X
+  row: 19
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

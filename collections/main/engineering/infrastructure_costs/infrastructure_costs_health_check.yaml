@@ -1,0 +1,71 @@
+name: Infrastructure costs health check
+description: Infrastructure costs health check for Engineering.
+entity_id: yibKpBO4JdujOHcwUXpOV
+creator_id: maz@metabase.com
+collection_id: 8DjMjHB5GRyF9OQuhWySE
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: FFHXi5kSAOGStxr7q7k5o
+  card_id: GI9r2o6Bp4XVWsJAIRdq3
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: OkIPl4ZmdkuRXnxL2QEt7
+  card_id: aCavHTdI6OG-siYeMaqq_
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: R1l8RZZSzI98AjrQ4gVb8
+  card_id: Eg1R9y61dVul_oLS03qGh
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 4RvDVxK6qGqvio_dMM8Iz
+  card_id: VcfoBuXRB46TWtYgpQCVj
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 0nfIYPf-DDu4jiRG7ca7G
+  card_id: 5FXIEsZYSNJ9JA2pB5xcj
+  row: 9
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: d2kn4jHyEh4b_ZExQem25
+  card_id: gRvIrinA_4vQbwNa4rEip
+  row: 16
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

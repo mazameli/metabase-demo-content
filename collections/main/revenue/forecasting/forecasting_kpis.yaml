@@ -1,0 +1,71 @@
+name: Forecasting KPIs
+description: Forecasting KPIs for Revenue.
+entity_id: 47fxBk6yw60hQJy31yfUY
+creator_id: maz@metabase.com
+collection_id: zHtE8X-aj6mc25-Q3htGV
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: DIeMFNbZu7LQGIivcoFqI
+  card_id: NLgp3LPNMkRdg_PQKGykL
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: a0VToieLMyoJBS7lWPjX5
+  card_id: X19-kvlTxJBTVKf-fbOas
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: C0Ou8Rk4fQ7d_byDdBoWh
+  card_id: yenxz0WznuzT6y3GEr5d-
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ibB5qY3BGjGthtpVHOd7i
+  card_id: 3X_lRliH4yRJYlfK5hNL1
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: SiOvkqiufch_Fp_1QLcCG
+  card_id: ddWhdKf7gVTCSiA0iby0w
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: siFlnQG3FU2cu8ILtr7jt
+  card_id: Cr04RB4EUFhqFysFesTSa
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

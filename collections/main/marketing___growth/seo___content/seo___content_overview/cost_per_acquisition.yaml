@@ -1,0 +1,32 @@
+name: Cost per acquisition
+entity_id: Ae8KGwL6In_qH_QbytyNl
+creator_id: maz@metabase.com
+display: scalar
+collection_id: KhFgJ8rSBbjkXyt8c3Zk_
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - TOTAL
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: HjwqwT2PId5xs87DY7kIB
+type: question

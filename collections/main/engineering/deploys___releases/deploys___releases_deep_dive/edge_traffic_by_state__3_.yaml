@@ -1,0 +1,47 @@
+name: Edge traffic by state (3)
+entity_id: 6655K7qLEbdWQQTd3SjD6
+creator_id: maz@metabase.com
+display: map
+collection_id: 0AG-N_qYvk86C0L501Efh
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - TOTAL
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - USER_ID
+      - - Sample Database
+        - null
+        - PEOPLE
+        - STATE
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings:
+  map.region: us_states
+  map.type: region
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: f2efFXmG1EnmiecJvhNgl
+type: question

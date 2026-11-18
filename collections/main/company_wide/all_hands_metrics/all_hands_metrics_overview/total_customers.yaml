@@ -1,0 +1,32 @@
+name: Total customers
+entity_id: gF1lH5buz3RslcSvMDiiB
+creator_id: maz@metabase.com
+display: scalar
+collection_id: K_F2bEPdFVW3pJ-CHXnWU
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - TOTAL
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: XUBBGj9fPOJM8bNUeQ_eN
+type: question

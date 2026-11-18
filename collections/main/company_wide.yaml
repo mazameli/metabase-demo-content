@@ -1,0 +1,7 @@
+name: Company-wide
+description: Official company-wide dashboards and questions.
+entity_id: DrjG5jLLk6rywbRUupHJQ
+slug: company_wide
+serdes/meta:
+- model: Collection
+is_remote_synced: true

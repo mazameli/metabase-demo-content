@@ -1,0 +1,7 @@
+name: Board reporting
+entity_id: Gsgb1tZseeNWzTaZdw3Sg
+slug: board_reporting
+parent_id: DrjG5jLLk6rywbRUupHJQ
+serdes/meta:
+- model: Collection
+is_remote_synced: true

@@ -1,0 +1,7 @@
+name: Pricing
+entity_id: iehbvecVu0NNu0pJD-03F
+slug: pricing
+parent_id: YEU0LhbQunTif7gnLxzwK
+serdes/meta:
+- model: Collection
+is_remote_synced: true

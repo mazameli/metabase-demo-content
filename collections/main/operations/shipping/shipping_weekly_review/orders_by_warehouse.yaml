@@ -1,0 +1,38 @@
+name: Orders by warehouse
+entity_id: TuNzsjTL8hVBU_ybJbrgi
+creator_id: maz@metabase.com
+display: pie
+collection_id: 5FrOnPCEowY6klaYXCCqv
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - CATEGORY
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: zh-TTMXOqAxqwoWTmLzFo
+type: question

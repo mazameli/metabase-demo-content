@@ -1,0 +1,71 @@
+name: Website funnel overview
+description: Website funnel overview for Marketing & Growth.
+entity_id: Giv_0j26jrTk9BWOszhIX
+creator_id: maz@metabase.com
+collection_id: GzBPPOJQbFExl52pqXFcI
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: fqISQT8Isuex38BPtN_Fu
+  card_id: fYnZQF7-9GDmeWwE4ttjI
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: GFmGYVt1xDwJ_G2-Z3HiQ
+  card_id: hfmClDMvpxpNK1UFBm6wv
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: i24URVX196bmPsdj3vUrZ
+  card_id: mPzjkApJy7J5iebHxlGW3
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Q7epmaEinZnUjK4gAK49m
+  card_id: ahCYmY_Wzeyr6nDuKfHKN
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 1GzcbZZVXkkd-JZefHDAW
+  card_id: V-hcET3J_w8RUwFky-VRz
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: laQa42W7AMbqwiGO8XYNQ
+  card_id: g-NDSCUg2C_80osdK_Es-
+  row: 9
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

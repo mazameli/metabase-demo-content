@@ -1,0 +1,33 @@
+name: Interviews per quarter
+entity_id: MG8QWJhH99LxV9QsQ896u
+creator_id: maz@metabase.com
+display: line
+collection_id: rocnJc6RSLQ1K6TutzOR6
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - DATE_RECEIVED
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

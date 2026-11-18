@@ -1,0 +1,7 @@
+name: Engineering
+description: Official engineering dashboards and questions.
+entity_id: 80og4wIn1PuLjiWIxR_JQ
+slug: engineering
+serdes/meta:
+- model: Collection
+is_remote_synced: true

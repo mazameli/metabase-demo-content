@@ -1,0 +1,39 @@
+name: Checks by status
+entity_id: foOq4d5lEab5LVIgEF8yq
+creator_id: maz@metabase.com
+display: pie
+collection_id: 1PhcnUFFp-lxNC_kheqGx
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - INVOICES
+          - PAYMENT
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - INVOICES
+        - PLAN
+    source-table:
+    - Sample Database
+    - null
+    - INVOICES
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

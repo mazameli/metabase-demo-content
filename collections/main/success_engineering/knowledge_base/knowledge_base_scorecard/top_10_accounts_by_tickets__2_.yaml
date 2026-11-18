@@ -1,0 +1,40 @@
+name: Top 10 accounts by tickets (2)
+entity_id: k9U7caQ15ga1VxDzpGEi6
+creator_id: maz@metabase.com
+display: row
+collection_id: 3V4QvjWIByuFjBwS0KN_p
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 0d6360bd-c17a-4a30-a7a4-f063d0913788
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - PAGE_URL
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 0d6360bd-c17a-4a30-a7a4-f063d0913788
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: thCkSjo8ofu9Bz3e2Mq4S
+type: question

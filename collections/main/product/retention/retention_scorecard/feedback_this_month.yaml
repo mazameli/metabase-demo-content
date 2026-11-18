@@ -1,0 +1,25 @@
+name: Feedback this month
+entity_id: 4TsitOnnHg8V3Rb6oRbn5
+creator_id: maz@metabase.com
+display: scalar
+collection_id: 5j-m2jWvt0Y62vQFMViYN
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: hJtqju8C8C9U9VfxN5mco
+type: question

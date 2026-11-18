@@ -1,0 +1,32 @@
+name: Weekly active accounts
+entity_id: zKiUwskoppsW5jmZJBer7
+creator_id: maz@metabase.com
+display: scalar
+collection_id: VCYTNbw3RQGMfZLE1Ibg2
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - FEEDBACK
+          - RATING
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: Y3ThdXX8qgWgKKBlWXXJs
+type: question

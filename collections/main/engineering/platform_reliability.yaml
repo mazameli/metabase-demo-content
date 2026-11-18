@@ -1,0 +1,7 @@
+name: Platform reliability
+entity_id: Y33z2GReQX5iu6XUev5jT
+slug: platform_reliability
+parent_id: 80og4wIn1PuLjiWIxR_JQ
+serdes/meta:
+- model: Collection
+is_remote_synced: true

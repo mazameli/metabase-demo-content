@@ -1,0 +1,71 @@
+name: Activation weekly review
+description: Activation weekly review for Product.
+entity_id: 5F5VgbGNR3BpHaNDRmdoH
+creator_id: maz@metabase.com
+collection_id: YUOagFebfp1FaPKuHxTby
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: cOMAyhdwCxtL0Mc5E_Yjj
+  card_id: 6LwqPMf2YG5vQU_XFKd5D
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: B5OcOTSlDyVP7rhj68VpK
+  card_id: GYutsSsYEjuN63WacLOqA
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 9qVcGUD3_wNYDo5oMu0nV
+  card_id: jxwuzyd-BvN12gVXVhB9S
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: xGh2B5wBWta6XGjNqkfBf
+  card_id: uE_rWL6kkCzfGXKSKYTLg
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: iF8VRsDvG-iIzgXmZEnKJ
+  card_id: _dpklKJCiIb6cKzwjUa2Y
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Zzs5eaJ__iv_fUU0F-E7J
+  card_id: 5MBruEm1z4BMfmueZ1lbN
+  row: 9
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

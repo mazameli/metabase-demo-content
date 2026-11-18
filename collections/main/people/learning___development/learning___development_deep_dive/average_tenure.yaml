@@ -1,0 +1,25 @@
+name: Average tenure
+entity_id: VY9s5rp4NvXV4iqkjWYHR
+creator_id: maz@metabase.com
+display: scalar
+collection_id: kQwxBmlBg2gkP49IRTXWo
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: a3edcZzb_VUggpUSHB4FZ
+type: question

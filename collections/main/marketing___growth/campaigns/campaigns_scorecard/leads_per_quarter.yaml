@@ -1,0 +1,34 @@
+name: Leads per quarter
+entity_id: TXQGiXyZBXE3cC_Mcn3pc
+creator_id: maz@metabase.com
+display: bar
+collection_id: M7_OkDQBFje8HwAW5OptM
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 1k6G8shJhmzhGnns_A1tQ
+type: question

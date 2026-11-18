@@ -1,0 +1,7 @@
+name: Security
+entity_id: dJSEAuD67Y-h3zC2Cu8nN
+slug: security
+parent_id: 80og4wIn1PuLjiWIxR_JQ
+serdes/meta:
+- model: Collection
+is_remote_synced: true

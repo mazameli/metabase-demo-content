@@ -1,0 +1,34 @@
+name: Records processed per week
+entity_id: jbE26S5lEKpAjBfTF0mUt
+creator_id: maz@metabase.com
+display: area
+collection_id: 9fvO6AcuTwl6B4XGmXBNd
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: week
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - TIMESTAMP
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 6PZzLs26VAnQ98MMHE84N
+type: question

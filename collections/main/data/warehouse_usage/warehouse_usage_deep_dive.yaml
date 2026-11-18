@@ -1,0 +1,71 @@
+name: Warehouse usage deep dive
+description: Warehouse usage deep dive for Data.
+entity_id: 2chs3qlwD2Wt_HXE8NzAd
+creator_id: maz@metabase.com
+collection_id: 1PhcnUFFp-lxNC_kheqGx
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: jDQWN5wuwYkgaSDltwShJ
+  card_id: id6sZ2pDpO3fl_AvOq8jY
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Vv8IFTp6B2hWNE66uOGYW
+  card_id: xSaBIm9POmeEVPQezBE4i
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: LIcVC8rEDwCps8OqaleAH
+  card_id: t6q6fLWE6bw138fhf5IaP
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: OBESpkqhmK7LfEhZFfEuJ
+  card_id: 3qob97NH-pEVv2wLwnmd5
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: sfN4VZo1xf1szL-uF0EHh
+  card_id: cslcHFofoY8OQfGYW4Fw_
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: C9srLJogg1d_6rLyurX14
+  card_id: RHrg3MI0R2PmXNxDjaqtL
+  row: 9
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

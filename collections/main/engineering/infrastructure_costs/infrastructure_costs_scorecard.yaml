@@ -1,0 +1,71 @@
+name: Infrastructure costs scorecard
+description: Infrastructure costs scorecard for Engineering.
+entity_id: 1CHCpZ6IWsl1DAengLD2j
+creator_id: maz@metabase.com
+collection_id: 8DjMjHB5GRyF9OQuhWySE
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: da_46D9elfiPwHxQGebQm
+  card_id: C9G08Ou20GWeDCE1KCwCM
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: wwliF784AWTfUbdu2dTKT
+  card_id: 0wiO_YOmthx4vYA28YYyb
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: moZMAdpG37zuYDVsMXDdc
+  card_id: f_ebi3ePeMxik47WSEre4
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: DWSSZ-SA7iiNPrmvysga_
+  card_id: LKsVlgmoTBuwDEydCXLlU
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: icJeXNIaNN2_cQn-hk2Bl
+  card_id: kibKLYy0SQTHrapM7mAXR
+  row: 9
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: jlwWYIhUeFgRkArVzwS30
+  card_id: cBAcYzgVTHTrd072TNhxR
+  row: 16
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

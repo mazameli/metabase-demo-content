@@ -1,0 +1,41 @@
+name: Board reporting deep dive
+description: Board reporting deep dive for Company-wide.
+entity_id: 7wY8WTg5SSWcaR65cUkGU
+creator_id: maz@metabase.com
+collection_id: Gsgb1tZseeNWzTaZdw3Sg
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 7pUZ-ajy35vc9IyciNjcf
+  card_id: h5B_CApGVGq2s0o4F6Viq
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: UePWcoNQlWCd_1oXPVYnQ
+  card_id: uv_OLhCS8U5HUx5KldRGQ
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: d2Cf11kXmuC3vYp1ZwZUs
+  card_id: lMrtrvVve7hPphLvIyycd
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

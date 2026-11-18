@@ -1,0 +1,7 @@
+name: Revenue
+description: Official revenue dashboards and questions.
+entity_id: YEU0LhbQunTif7gnLxzwK
+slug: revenue
+serdes/meta:
+- model: Collection
+is_remote_synced: true

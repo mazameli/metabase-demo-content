@@ -1,0 +1,45 @@
+name: Top 10 cities by signups
+entity_id: dTKbOxuRNs6juuQtrjv3f
+creator_id: maz@metabase.com
+display: row
+collection_id: EbYWCwLkCdBt2rtNBXZl2
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: b1c3f3fb-17d6-42fc-925c-8292de125896
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - VENDOR
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - b1c3f3fb-17d6-42fc-925c-8292de125896
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: wlq-yr77rUpTOiaTYVQsw
+type: question

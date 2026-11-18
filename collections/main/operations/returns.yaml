@@ -1,0 +1,7 @@
+name: Returns
+entity_id: tRoqnM3hFXe36m8czpReR
+slug: returns
+parent_id: C_gWzciDbiEO-FvhHLM0y
+serdes/meta:
+- model: Collection
+is_remote_synced: true

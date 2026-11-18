@@ -1,0 +1,25 @@
+name: Cost per acquisition
+entity_id: VML07gV-uK5Dso6-5hFBG
+creator_id: maz@metabase.com
+display: scalar
+collection_id: M7_OkDQBFje8HwAW5OptM
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: j53R6p5lP7aqcdvyp3LQG
+type: question

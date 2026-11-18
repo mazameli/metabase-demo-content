@@ -1,0 +1,71 @@
+name: Brand overview
+description: Brand overview for Marketing & Growth.
+entity_id: frczKMBTG32XE4vxp-4VH
+creator_id: maz@metabase.com
+collection_id: EbYWCwLkCdBt2rtNBXZl2
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: HczNJDCGX1kE7IM9L6ohf
+  card_id: 5eX_EGXX4DppVIbmjAPH9
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: h0oQlFbGm3G6I6tv2TccG
+  card_id: YF7OPrl43Q3kd2nuVJ1EX
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: cEVMS85I2iWey83rC4o1X
+  card_id: vp24gVD4jbFYaRVrrL0ov
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: oudFJQN0ioIdVPnE55WAC
+  card_id: pbgineFNytEmcOCZ-XNfv
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ZNWaL4D-piMU7_RkQlqCH
+  card_id: eSh7BOKOrCjGKq7KsmcJ0
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: kbmuxuaMKWORsHZdk1oa9
+  card_id: LZ3zpAQciEUYqoVSDSxHz
+  row: 12
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

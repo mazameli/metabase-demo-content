@@ -1,0 +1,32 @@
+name: At-risk accounts
+entity_id: DELRPd0k5aIF0-VxBBXsH
+creator_id: maz@metabase.com
+display: scalar
+collection_id: DhiLdWsEWieVmhBU1NfPT
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - ACCOUNTS
+          - SEATS
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: l01lWzNzVQ8n2u7FHxICk
+type: question

@@ -1,0 +1,32 @@
+name: Tickets by priority
+entity_id: OGZRSIeOAjApDUW4XPjRs
+creator_id: maz@metabase.com
+display: row
+collection_id: QbjlyxPMFe_u2h5EAJMgA
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - SOURCE
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

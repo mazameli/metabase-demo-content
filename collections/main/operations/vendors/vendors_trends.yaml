@@ -1,0 +1,71 @@
+name: Vendors trends
+description: Vendors trends for Operations.
+entity_id: _BH0NERMrmvC8CYV-DUk-
+creator_id: maz@metabase.com
+collection_id: Bo8wrNxY5faz2nN3FBEiu
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: dFDaldO-SEsf0kbDCEzet
+  card_id: 9M3CP_p2UzjURPS1vUx_h
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: VsFswmBG0v8LF_r2wmF-1
+  card_id: SJk2LZYTBRXFFhKcPJnMt
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: xColv1-RHMU8uFoGhWem-
+  card_id: DgCA-0eTqgrkDST4-gTTn
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: XP0TAt42dJb8aZ0FLUguS
+  card_id: fem2n7ziQeGEtAS-jKfeW
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Vr-mU3M9HJPkcNLuTG8Kv
+  card_id: LadW2vfDqWd2jNlPDi3l8
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: syNaUz8kXM_ZSPIdtUxtm
+  card_id: MNRcqbLCk-uF9XuLa5WAu
+  row: 9
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

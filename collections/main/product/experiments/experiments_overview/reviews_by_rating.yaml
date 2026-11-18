@@ -1,0 +1,33 @@
+name: Reviews by rating
+entity_id: pMVugHlKDMr47nxelGtxV
+creator_id: maz@metabase.com
+display: pie
+collection_id: -Zsxm2Ate8etJL3HENxh9
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - RATING_MAPPED
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 8Qcn_EGMnpLf1nsG-wO9X
+type: question

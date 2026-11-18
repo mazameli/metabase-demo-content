@@ -1,0 +1,52 @@
+name: Top 10 products by revenue
+entity_id: JYkN6LHBRXw8XoGzjXDYS
+creator_id: maz@metabase.com
+display: bar
+collection_id: Aqrsu8sW5zlt2_hknJYzJ
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - lib/uuid: c2614f8c-ff34-419e-a93a-832fdfe147e0
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - TOTAL
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - TITLE
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - c2614f8c-ff34-419e-a93a-832fdfe147e0
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 8pqZBSRHTZVQpvMLY9iDu
+type: question

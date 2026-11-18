@@ -1,0 +1,61 @@
+name: API performance monthly report
+description: API performance monthly report for Engineering.
+entity_id: ogzNeYTu9yEwpguggcDTS
+creator_id: maz@metabase.com
+collection_id: QaaoIRo50fxVjHpl96Q0h
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: rf1mh-pqJtuJU-5aQ1ld2
+  card_id: e9LUsrnhR0TdZICWjnzZI
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: FpEYM7T0Ln2Eo6FdFEPmR
+  card_id: DfGWhCza4-GrE9YgG-j4x
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: mILPfW3rZyBXKz4axbSWu
+  card_id: Jogjbpp9bLVmBz392hzcJ
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: wJGSucXb5Qh7ZgpiwFozJ
+  card_id: KkmWFgkKmiVpwZ-6e3rYQ
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: LMmR-lhy95WOvni5sYm1z
+  card_id: Ki3DxfYAcir0s2aAyvftl
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

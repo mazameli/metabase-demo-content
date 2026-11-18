@@ -1,0 +1,34 @@
+name: Tickets resolved per month
+entity_id: oqMhrTSH2XSVB_0UhKiho
+creator_id: maz@metabase.com
+display: bar
+collection_id: RR-k1MNEW_tKlRZKjpodO
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: month
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - CANCELED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: Te-Xpl-bRoZpnfITNH5xR
+type: question

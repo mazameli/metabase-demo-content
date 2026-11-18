@@ -1,0 +1,33 @@
+name: Revenue by acquisition source
+entity_id: 2gmy3vYzRfOi1aaNxpggS
+creator_id: maz@metabase.com
+display: pie
+collection_id: h86joYtP9fdg5NmZb8f8Y
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - PEOPLE
+        - SOURCE
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: Ct5qtQ6qbOH_1bnblVRdr
+type: question

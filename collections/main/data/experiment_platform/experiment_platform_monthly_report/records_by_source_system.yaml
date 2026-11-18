@@ -1,0 +1,33 @@
+name: Records by source system
+entity_id: gJ88XN1GnFqokIsqexLtj
+creator_id: maz@metabase.com
+display: row
+collection_id: er7xcC3yaj7lJ3fzcxu4l
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - PEOPLE
+        - SOURCE
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: D0uX6lpySPJt1hkVckgyr
+type: question

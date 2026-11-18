@@ -1,0 +1,41 @@
+name: Health checks per week
+entity_id: I5IPyBsKwZTP7wC5nuDNc
+creator_id: maz@metabase.com
+display: line
+collection_id: DhiLdWsEWieVmhBU1NfPT
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - REVIEWS
+          - RATING
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: week
+      - - Sample Database
+        - null
+        - REVIEWS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - REVIEWS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: l01lWzNzVQ8n2u7FHxICk
+type: question

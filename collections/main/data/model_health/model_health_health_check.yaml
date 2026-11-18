@@ -1,0 +1,61 @@
+name: Model health health check
+description: Model health health check for Data.
+entity_id: 2ODNX8R00d6JWuUt3fSEq
+creator_id: maz@metabase.com
+collection_id: WWl_7DtUIWOidImJrRyQ_
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: ym1rL7P5pxP2AdWH-Y2pA
+  card_id: w05arT3qGXWhz9XSwLLJK
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ouCqgXZrp8Yh853mMqZtj
+  card_id: 2YX5H2cAnS5AMQH-AxigG
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: w1iq1YgfM3ABMSBnoxnv7
+  card_id: FiCKrVr2lnvRkNIEDrYXR
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: QPY2lvaFH5XeTWaPmCN4X
+  card_id: 2xV4DC-BtBFhRfiy9kKgi
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: KI_CVJYW8hic0PGsHmB_F
+  card_id: I4FGW3KoIIVYt5vwWfoxD
+  row: 13
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

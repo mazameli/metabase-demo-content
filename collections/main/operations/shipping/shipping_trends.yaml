@@ -1,0 +1,41 @@
+name: Shipping trends
+description: Shipping trends for Operations.
+entity_id: wPr2rfnZCkWlVM86eNp9T
+creator_id: maz@metabase.com
+collection_id: 5FrOnPCEowY6klaYXCCqv
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: IS7E771EQ_XiS7xSMqHzB
+  card_id: QNkA9RpXLvJ8pPQGosbhA
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: U-O_uSTi94Qsldgxkca1o
+  card_id: VQvAKM0bgktyAPxwQbdvA
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: TExxzQy0_xbwpiqvZon4y
+  card_id: ZjlVY-OiPMrC_TsoGbDqB
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

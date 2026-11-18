@@ -1,0 +1,33 @@
+name: Applications per quarter
+entity_id: 0Y-NxWx0JYlYi1BrapJKe
+creator_id: maz@metabase.com
+display: line
+collection_id: ThgVyeNlRkXVM5VYNBA2n
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - PEOPLE
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

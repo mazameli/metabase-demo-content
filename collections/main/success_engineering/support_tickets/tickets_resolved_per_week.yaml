@@ -1,0 +1,33 @@
+name: Tickets resolved per week
+entity_id: MtdEUOtJ-gP-13TyOU-Xx
+creator_id: maz@metabase.com
+display: bar
+collection_id: RR-k1MNEW_tKlRZKjpodO
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: week
+      - - Sample Database
+        - null
+        - REVIEWS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - REVIEWS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

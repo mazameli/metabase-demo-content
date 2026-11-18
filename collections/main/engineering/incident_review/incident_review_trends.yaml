@@ -1,0 +1,51 @@
+name: Incident review trends
+description: Incident review trends for Engineering.
+entity_id: aSNWfkO7LmhmIEIywrFvE
+creator_id: maz@metabase.com
+collection_id: c9edz2QnkdL-Zfb8sAUUR
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: bSh50d6FAFUAH41B1s2-b
+  card_id: OOQzpdnJq4D2TJTFLnGhb
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: otuX85zAgT3_5-j9GaFj5
+  card_id: lz2LMTQpb7uTtkEBOr7DS
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: arBRvacaV4lRleNDm9DzO
+  card_id: _V3fjYAtnBINtJZJwTEOl
+  row: 13
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: LGJQwUUqbusS4yva63kUw
+  card_id: JxSbFlXLLhoVfcNZxTDFi
+  row: 20
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

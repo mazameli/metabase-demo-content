@@ -1,0 +1,32 @@
+name: Average rating (2)
+entity_id: Vy5ILYEY6Sp0cWIwIOnWg
+creator_id: maz@metabase.com
+display: scalar
+collection_id: YsouTgbXg8YFNaHn8pL2n
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - ACCOUNTS
+          - SEATS
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: Lc6NRGYT4NwDswqDruT0D
+type: question

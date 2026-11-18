@@ -1,0 +1,32 @@
+name: Trial conversion rate
+entity_id: LbolCg0eTbdpYZjnGRLnM
+creator_id: maz@metabase.com
+display: scalar
+collection_id: KuKyXkhzzqANi2yI6vFyQ
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - TOTAL
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: maCnhfKhayApg1cy1OFqc
+type: question

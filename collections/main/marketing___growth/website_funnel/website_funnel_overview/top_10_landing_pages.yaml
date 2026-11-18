@@ -1,0 +1,40 @@
+name: Top 10 landing pages
+entity_id: V-hcET3J_w8RUwFky-VRz
+creator_id: maz@metabase.com
+display: row
+collection_id: GzBPPOJQbFExl52pqXFcI
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 7eb2af86-18a2-438e-b1fa-8193d151a536
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - PAGE_URL
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 7eb2af86-18a2-438e-b1fa-8193d151a536
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: Giv_0j26jrTk9BWOszhIX
+type: question

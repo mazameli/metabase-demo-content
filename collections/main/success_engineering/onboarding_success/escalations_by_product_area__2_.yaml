@@ -1,0 +1,32 @@
+name: Escalations by product area (2)
+entity_id: sC_XJWfAiY27XxyZGsjIA
+creator_id: maz@metabase.com
+display: pie
+collection_id: QbjlyxPMFe_u2h5EAJMgA
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - FEEDBACK
+        - RATING_MAPPED
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

@@ -1,7 +1,0 @@
-name: Acme Analytics
-description: Example dashboards for the Acme sample store, synced from Git.
-entity_id: 5zbkyEG6A_FOPMdcFLh-g
-slug: acme_analytics
-serdes/meta:
-- model: Collection
-is_remote_synced: true

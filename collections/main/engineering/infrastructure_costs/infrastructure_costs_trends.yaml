@@ -1,0 +1,51 @@
+name: Infrastructure costs trends
+description: Infrastructure costs trends for Engineering.
+entity_id: tSgClV4Q21ehhycD0WvNY
+creator_id: maz@metabase.com
+collection_id: 8DjMjHB5GRyF9OQuhWySE
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: KIWulmaNikDuEL93fw2o5
+  card_id: EQQ1Yz27cMbhiXD2FOfu_
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: RJ8SiPwyHT0lwQ-7qPl9f
+  card_id: INuZ7p0GjOfnQnBuBCEXz
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: n9oCk-gpoYWsySMy_FQ-I
+  card_id: bHD4-JZ-60mCaymztr2H0
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ae029NifiE-7_02ObMMXh
+  card_id: fPd_Mu9YlIF67_sisAnoI
+  row: 13
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

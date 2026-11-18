@@ -1,0 +1,40 @@
+name: Top 10 vendors by rating
+entity_id: 5JHRxE4nADqulUJqGKunW
+creator_id: maz@metabase.com
+display: row
+collection_id: YUOagFebfp1FaPKuHxTby
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: fc85e199-7b80-4548-9e2d-900d63f9cbdc
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - PAGE_URL
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - fc85e199-7b80-4548-9e2d-900d63f9cbdc
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: v9XR6Upkqk3czn1koPi56
+type: question

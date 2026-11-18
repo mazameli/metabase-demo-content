@@ -1,0 +1,71 @@
+name: All-hands metrics scorecard
+description: All-hands metrics scorecard for Company-wide.
+entity_id: NYLXn5QdCpP6AWUbv_nZJ
+creator_id: maz@metabase.com
+collection_id: K_F2bEPdFVW3pJ-CHXnWU
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: cI_pSf4UNbPvKbzJ4tVhG
+  card_id: PgJHrnW6eEH-Cb_yvUykZ
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 6-NegjSzKxshLRQdKZLJN
+  card_id: qIBAUHD_5HOiE5vbdEzPX
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: orsR_o4BfzOH8qBB9jXdV
+  card_id: wNcvPddV4bVSoruAEs7Hx
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: VZUIpJCXXomDgSRyzFBWR
+  card_id: EcCOFCZJO_7_GHpzG0kBU
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: moXqcsycrlWsHNv1LR306
+  card_id: WARIkxEoP-_4n2N2yuSkg
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: rfbBCIQ-AHUL_4opxkD2L
+  card_id: M5TzIpBYvLXCjl7RaQHLK
+  row: 9
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

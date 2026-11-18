@@ -1,0 +1,7 @@
+name: Lifecycle email
+entity_id: M4fMh7wxHufRNZ9951FHn
+slug: lifecycle_email
+parent_id: rZKzF1tw70I8ySjtB6-8h
+serdes/meta:
+- model: Collection
+is_remote_synced: true

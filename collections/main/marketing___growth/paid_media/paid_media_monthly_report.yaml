@@ -1,0 +1,61 @@
+name: Paid media monthly report
+description: Paid media monthly report for Marketing & Growth.
+entity_id: Ct5qtQ6qbOH_1bnblVRdr
+creator_id: maz@metabase.com
+collection_id: h86joYtP9fdg5NmZb8f8Y
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: AkqOUeFcS7WKZIqSqfUUR
+  card_id: 8zHBmDgzfV8iCuAT6DNr9
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: AX0TU3X_V1JWx8u9POblz
+  card_id: 7-kJG4ySo7QQ48tCdshXi
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: v5cWk6IdeNf8xMXnw5q4u
+  card_id: vK_JVzSv0V6Kp6iOX7Yss
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: U2I5LbajPwlhlvqHdksoP
+  card_id: 2gmy3vYzRfOi1aaNxpggS
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: lJLn0w03z-3vmRkgH9lRl
+  card_id: TK7ElUPcmFu5vuroOkRAU
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

@@ -1,0 +1,71 @@
+name: Brand weekly review
+description: Brand weekly review for Marketing & Growth.
+entity_id: wlq-yr77rUpTOiaTYVQsw
+creator_id: maz@metabase.com
+collection_id: EbYWCwLkCdBt2rtNBXZl2
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: ysXu_44c2Kn5XKBSu-wLj
+  card_id: 4EEN_X6kT3FEmEJ-0bPlv
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: FS7IIiunVWDIN9BMp_Q8T
+  card_id: 8Wh1gKZr39gFWFdJn613P
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: cGtVz1FQquWEX14dF2smQ
+  card_id: dTKbOxuRNs6juuQtrjv3f
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: JUwAA6rNkjtjeFjxOtu3z
+  card_id: ieRNct5c4gYf_V42OdIhk
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 4PnWggHSU1W_8LSjqw1Qy
+  card_id: eTkuFsIL9GUoJ4W-iDXC8
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: nFAHARHZ8fYSjebDgZyEZ
+  card_id: QH2XewPYmHfTpy5tsJN-Y
+  row: 12
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

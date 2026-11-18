@@ -1,0 +1,71 @@
+name: dbt freshness monthly report
+description: dbt freshness monthly report for Data.
+entity_id: bzx1dJsNaXFsNGbkw4k96
+creator_id: maz@metabase.com
+collection_id: fOUsB2EVoUlwj2nJPtj45
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: nzdJQIBTeYyaWrOLm7RQ3
+  card_id: Raj5cecb1o0W6G8VSlIyS
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 1kzt0pGePuHlq-ipmAgkS
+  card_id: lSzfwosYBTpbvg4NM1stv
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: BU25KrAiat_MuF511-GhA
+  card_id: yluhRMwucHh7zLXujNlh7
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 5CeRK12KB2y0N5ORlyJ5a
+  card_id: Y93Iu4dsQp19gP_T_zJw3
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: NLKNPHURx_i_YFUsL3IH2
+  card_id: Le4L9FiuvLDfus4GE1ZSL
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: K2DfENFtnkEKBf_qY3bj9
+  card_id: O-EpyRb7A0DZXcZiTUJq7
+  row: 19
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

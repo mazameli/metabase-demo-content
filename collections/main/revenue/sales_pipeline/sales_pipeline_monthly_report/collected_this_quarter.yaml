@@ -1,0 +1,32 @@
+name: Collected this quarter
+entity_id: TnjAH3NEOLnGMR3HA3lWf
+creator_id: maz@metabase.com
+display: scalar
+collection_id: eyD3-4zcC-MEdrmi5H8S_
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - TOTAL
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 0sD8L9BmC-Q1SN487-w21
+type: question

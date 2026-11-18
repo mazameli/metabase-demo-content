@@ -1,0 +1,51 @@
+name: dbt freshness deep dive
+description: dbt freshness deep dive for Data.
+entity_id: rLKfnZF8--t76K4mCr6Xz
+creator_id: maz@metabase.com
+collection_id: fOUsB2EVoUlwj2nJPtj45
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: JmuRjofkxs2mAv3ao48ZR
+  card_id: 5wstUEfSqINBpOOJXvReA
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: FFCT65Fzgt25oRYdfYWdQ
+  card_id: lLOtX3Ibxj1C1MdyKYx2Z
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: EmWpwXEyVxvLGnjvSvoha
+  card_id: 3qtcbmIUTFZt4ccH3wMIl
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 1En384EDFprlaPbHABEWp
+  card_id: lAA139rRgLRyRRThCBH9_
+  row: 13
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

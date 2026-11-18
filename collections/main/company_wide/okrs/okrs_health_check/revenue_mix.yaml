@@ -1,0 +1,33 @@
+name: Revenue mix
+entity_id: p9LDC7KSIbutD6JwLKQWC
+creator_id: maz@metabase.com
+display: pie
+collection_id: 2LsJh4H2Q-r0ZCmeMDoBS
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - SOURCE
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 0Dx8xdiLlcq6wuXZJSyEm
+type: question

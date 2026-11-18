@@ -1,0 +1,71 @@
+name: Platform reliability overview
+description: Platform reliability overview for Engineering.
+entity_id: rsN-8o6rkrG1MizjD0BCp
+creator_id: maz@metabase.com
+collection_id: Y33z2GReQX5iu6XUev5jT
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 0oP0eddFql-hhz5AL4lOk
+  card_id: ieAWHNOkrADaojfClaKGm
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: rmldaQl6D6Ysyti_3onLh
+  card_id: 80vDd014hsSZYexHYCS3d
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: eNucjN_SQ1maJHA_jodh8
+  card_id: C3ulbygWFZZ2VJ7XYTN-1
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 9354f52_f8CjMGjMp1FNd
+  card_id: ECU87tBR6GI3yqAcCUckF
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: zGf7JGNtTAYnxlIW2ajmN
+  card_id: d-vLo3csCE4SWMHmSSUlU
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: hs0mQzie8P32TeHvvZ98V
+  card_id: N0YtowVJ0tWnt0bDp5YH1
+  row: 19
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

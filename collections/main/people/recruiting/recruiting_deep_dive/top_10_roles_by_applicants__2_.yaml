@@ -1,0 +1,40 @@
+name: Top 10 roles by applicants (2)
+entity_id: ulU6yMKrw5BSd9gwO4C94
+creator_id: maz@metabase.com
+display: row
+collection_id: ovLpJLcKeLOdQozAnJVGh
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: ab36cd82-2c86-4fe6-8408-457a843aaff6
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - COUNTRY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - ab36cd82-2c86-4fe6-8408-457a843aaff6
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: nDlCQY0jHhTwx0UZFEQQu
+type: question

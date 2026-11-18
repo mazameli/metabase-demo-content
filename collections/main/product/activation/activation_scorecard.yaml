@@ -1,0 +1,51 @@
+name: Activation scorecard
+description: Activation scorecard for Product.
+entity_id: VvqjEaoa7BU5pUtfPtV7C
+creator_id: maz@metabase.com
+collection_id: YUOagFebfp1FaPKuHxTby
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 3cKbVcZmmyFMWjxVoOzHU
+  card_id: -78Gt5B4LjHKhP9culcla
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: tDb4Z464Q-Tf0GLczQWAO
+  card_id: ZghCf6Ezd1fjWkzxasjGy
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: znubBxFU0hPyTR0mSiQW0
+  card_id: Nms3rRpB-CAQru0VYACV6
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: rlZXyLSEnCHHQdww4h5vm
+  card_id: JMYcnOfzrWmaLhhTGKMjz
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

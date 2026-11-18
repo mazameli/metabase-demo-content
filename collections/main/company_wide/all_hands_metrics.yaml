@@ -1,0 +1,7 @@
+name: All-hands metrics
+entity_id: K_F2bEPdFVW3pJ-CHXnWU
+slug: all_hands_metrics
+parent_id: DrjG5jLLk6rywbRUupHJQ
+serdes/meta:
+- model: Collection
+is_remote_synced: true

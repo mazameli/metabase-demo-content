@@ -1,0 +1,61 @@
+name: Experiment platform weekly review
+description: Experiment platform weekly review for Data.
+entity_id: abVNaQQUfVrU62arlq_Oi
+creator_id: maz@metabase.com
+collection_id: er7xcC3yaj7lJ3fzcxu4l
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: E0RrDA3DnXByHINqJEsDN
+  card_id: buhe5eJx_viBZ2SwN52-q
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Zj58mRo9z2lN86LRKDOiU
+  card_id: 9IE-AdbNIv1FR6HYLkp2T
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Uk1jdj6i1u_hjrwCBdxbq
+  card_id: 1WtH5wDIgwseduJ5l_3yv
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: mpedQ2aN_uq_MqgXRzbDi
+  card_id: _Vcv9wpto20LhFrMQfEZU
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Te1lhs4GSw86sa3Fg-CWl
+  card_id: B57Xd8SShWC3ln5Y8DtPE
+  row: 19
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

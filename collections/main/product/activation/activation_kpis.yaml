@@ -1,0 +1,41 @@
+name: Activation KPIs
+description: Activation KPIs for Product.
+entity_id: v9XR6Upkqk3czn1koPi56
+creator_id: maz@metabase.com
+collection_id: YUOagFebfp1FaPKuHxTby
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: y0T9fLWBRnqFAPfHOxoAj
+  card_id: vXcMXaBbUB7JKKQiJ-Jne
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: V7FeIEwF21c2m9dz-FtLN
+  card_id: VOyN-MpVM42SkmW4GbQXf
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 2Yno6mQm4DgzL0gXy4uU0
+  card_id: 5JHRxE4nADqulUJqGKunW
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

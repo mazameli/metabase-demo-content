@@ -1,0 +1,7 @@
+name: Billing
+entity_id: q9NRusZ7d18UqDtxfMN33
+slug: billing
+parent_id: YEU0LhbQunTif7gnLxzwK
+serdes/meta:
+- model: Collection
+is_remote_synced: true

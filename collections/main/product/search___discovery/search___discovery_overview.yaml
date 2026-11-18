@@ -1,0 +1,41 @@
+name: Search & discovery overview
+description: Search & discovery overview for Product.
+entity_id: Y3ThdXX8qgWgKKBlWXXJs
+creator_id: maz@metabase.com
+collection_id: VCYTNbw3RQGMfZLE1Ibg2
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: KV9IavbXdV78YxMA99_O7
+  card_id: zKiUwskoppsW5jmZJBer7
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: BGGSnEH-XgvMTEnrnmkko
+  card_id: RSaHLoRyOBOLcyLpdU8iz
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: kX2Hz-vpnUmvYoRDfbLYq
+  card_id: ASZ6BGoYPJGtUTzY92usy
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

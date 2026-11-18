@@ -1,0 +1,61 @@
+name: Expansion deep dive
+description: Expansion deep dive for Revenue.
+entity_id: YheuQwMb_xX-aNu4kw_fh
+creator_id: maz@metabase.com
+collection_id: ILY2ff1QzP4W_H3oetne9
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 0GKKa-w0o0A1qCAKVmt55
+  card_id: QPP5iHQcdyrLn8yrbOjql
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Ry247PxTHHhcA91vS98TJ
+  card_id: LxDiV48R6Sc0bTyYLniAB
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: AZaRU5cFpBkEgEtE3A6mf
+  card_id: EoW76JJ4bumlS1y3y1pEX
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: d4srP055M5FxaOay0kR7x
+  card_id: LuSjFaXlZR0uA00S5SJWP
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: -2k0eQJAqFg_IlyVSShwi
+  card_id: 3Y2adnybyT_n6rfxW1jCE
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

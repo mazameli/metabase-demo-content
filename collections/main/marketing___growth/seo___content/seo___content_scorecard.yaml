@@ -1,0 +1,51 @@
+name: SEO & content scorecard
+description: SEO & content scorecard for Marketing & Growth.
+entity_id: yVxH0W9mOdTmuAufbsvgz
+creator_id: maz@metabase.com
+collection_id: KhFgJ8rSBbjkXyt8c3Zk_
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: Pf0_96Hw26DDUjuazN_jR
+  card_id: 11A4yOT5nkM21wQY3rscP
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ecoIZVbAOhbxFsVygtQGk
+  card_id: cxl5V7RRVD3amMZmnxDfC
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: jr1GdE6oEmWohoMTvkswJ
+  card_id: 3uMoIiubHCMvq0xwYHZ4B
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: a1VtMHhn-lVetBUYzSmbE
+  card_id: eXgDXic3v6unY1j7yYlPr
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

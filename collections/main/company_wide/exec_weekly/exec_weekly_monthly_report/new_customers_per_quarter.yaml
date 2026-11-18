@@ -1,0 +1,34 @@
+name: New customers per quarter
+entity_id: mJwxoSQcj-4UbVssZ_1JV
+creator_id: maz@metabase.com
+display: area
+collection_id: Aqrsu8sW5zlt2_hknJYzJ
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - PEOPLE
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: EOdTmjMVaeSYnUVLhIEB4
+type: question

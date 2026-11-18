@@ -1,0 +1,7 @@
+name: Inventory
+entity_id: iQ9OsRXNefjbnNlVZMNwf
+slug: inventory
+parent_id: C_gWzciDbiEO-FvhHLM0y
+serdes/meta:
+- model: Collection
+is_remote_synced: true

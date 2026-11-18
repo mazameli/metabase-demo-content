@@ -1,0 +1,61 @@
+name: Developer productivity scorecard
+description: Developer productivity scorecard for Engineering.
+entity_id: AL6OuTrmAS_zuNl-n2kvy
+creator_id: maz@metabase.com
+collection_id: rZSNZMH7T_xgYqlixU4iy
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: IP-1tQ6BPzVpC1dAMZrGX
+  card_id: ZME3Z6VfN1874b66kIJD6
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 12AbTQHgIbEA6f6kXkiE5
+  card_id: 3843YVtQULwsVpVE8Cfzx
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: IFKJAj_LjYc1ybtcwW3c_
+  card_id: PFgLTiAJANrqemEaZfBNJ
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: QkNTV7hpulh0IIaGwkNgr
+  card_id: Gty_EQjbo02CmNzTRaAWn
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: pdfwifiq3mhx2ejWULEbU
+  card_id: JdeRf5VVbH5ZulTGcuJ9R
+  row: 12
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

@@ -1,0 +1,41 @@
+name: Experiments scorecard
+description: Experiments scorecard for Product.
+entity_id: vUGMa87-2OP1ts8SkID3C
+creator_id: maz@metabase.com
+collection_id: -Zsxm2Ate8etJL3HENxh9
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: fS_CApTwfulHNHdQ1nlt9
+  card_id: RKgdLvBXTwDgtvR36TqMl
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: lDMWupZ1y74TycUe0x1TA
+  card_id: lrE6XRkfOeUjtu3hMbSS4
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: _APF4osLJU3-zLywjiXtQ
+  card_id: TzfJRQlCircq_3ptxuVeO
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

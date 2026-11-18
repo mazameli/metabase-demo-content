@@ -1,0 +1,32 @@
+name: Tables monitored
+entity_id: id6sZ2pDpO3fl_AvOq8jY
+creator_id: maz@metabase.com
+display: scalar
+collection_id: 1PhcnUFFp-lxNC_kheqGx
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - ACCOUNTS
+          - SEATS
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 2chs3qlwD2Wt_HXE8NzAd
+type: question

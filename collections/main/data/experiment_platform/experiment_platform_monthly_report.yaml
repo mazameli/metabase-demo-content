@@ -1,0 +1,51 @@
+name: Experiment platform monthly report
+description: Experiment platform monthly report for Data.
+entity_id: D0uX6lpySPJt1hkVckgyr
+creator_id: maz@metabase.com
+collection_id: er7xcC3yaj7lJ3fzcxu4l
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: Fnmkc0IP-Ny9JVEGDraLU
+  card_id: gJ88XN1GnFqokIsqexLtj
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ydVtiDaLLxqOUlqKIxXXJ
+  card_id: r2g4_-ZNALD7durr5nQfe
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 56Fthb3Yn6NPWCjFqZ3gF
+  card_id: lgp1mSumhM77X79eE66Bf
+  row: 13
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: QK43TTTX6RPYjEc1zATBh
+  card_id: kKSJIsyej_k6BePH2UKuz
+  row: 20
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

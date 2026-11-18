@@ -1,0 +1,7 @@
+name: Forecasting
+entity_id: zHtE8X-aj6mc25-Q3htGV
+slug: forecasting
+parent_id: YEU0LhbQunTif7gnLxzwK
+serdes/meta:
+- model: Collection
+is_remote_synced: true

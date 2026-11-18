@@ -1,0 +1,61 @@
+name: Billing scorecard
+description: Billing scorecard for Revenue.
+entity_id: x3-RI88jH_VZ7NLSz83FB
+creator_id: maz@metabase.com
+collection_id: q9NRusZ7d18UqDtxfMN33
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: -CQ3MednDZ_LCNR72uH5V
+  card_id: P8mG_1_nwM5wdKG6hrSf6
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: c9UuCWSmHU1v6nKxVam7-
+  card_id: dx-mTz6UmJx0ESH53SJAB
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: eJEQyEi2-mCiETJCjvt-8
+  card_id: 6O3IN5zL9aaUw6hM9gc_R
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: lVIBVG8jG1EM2LxF8K7hf
+  card_id: JDOOn72Asx6iLHCfXH3a_
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 88Z6nlgVjxEviGvI_jBv5
+  card_id: OwKirKyPv2H2u91QD8w_E
+  row: 19
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

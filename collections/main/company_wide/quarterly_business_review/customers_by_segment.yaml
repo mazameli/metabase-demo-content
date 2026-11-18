@@ -1,0 +1,32 @@
+name: Customers by segment
+entity_id: GujZkLI1r4rZ8bu1XTGEy
+creator_id: maz@metabase.com
+display: pie
+collection_id: 9nMBsk7FToMcQ9dBQgP9O
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - PEOPLE
+        - SOURCE
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

@@ -1,0 +1,7 @@
+name: Operations
+description: Official operations dashboards and questions.
+entity_id: C_gWzciDbiEO-FvhHLM0y
+slug: operations
+serdes/meta:
+- model: Collection
+is_remote_synced: true

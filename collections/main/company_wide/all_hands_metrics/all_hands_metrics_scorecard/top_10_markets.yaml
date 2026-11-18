@@ -1,0 +1,45 @@
+name: Top 10 markets
+entity_id: WARIkxEoP-_4n2N2yuSkg
+creator_id: maz@metabase.com
+display: row
+collection_id: K_F2bEPdFVW3pJ-CHXnWU
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 132f6b78-0bc0-40b0-8bf3-d104f28eb89d
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - VENDOR
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 132f6b78-0bc0-40b0-8bf3-d104f28eb89d
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: NYLXn5QdCpP6AWUbv_nZJ
+type: question

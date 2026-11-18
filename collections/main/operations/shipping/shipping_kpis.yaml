@@ -1,0 +1,51 @@
+name: Shipping KPIs
+description: Shipping KPIs for Operations.
+entity_id: HjcU1nv7jRsQhcEUEcwnQ
+creator_id: maz@metabase.com
+collection_id: 5FrOnPCEowY6klaYXCCqv
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: p3W5CTZkQb_czmszNVV3F
+  card_id: GELuSAdz9Gc-xf1VjoTgi
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: -czxELNRJwj-tTC7SJrBQ
+  card_id: qyWqpjkr2kmNHzmiXLN34
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: QLwbBXbHuvxPFWou1grqx
+  card_id: zA1Q9z2r9_rL9PU4UIY73
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: CUaLl1mL_Nom8ajXcmCtd
+  card_id: KPEc2mzmTA2U7NCPIYT-H
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

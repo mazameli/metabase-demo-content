@@ -1,0 +1,45 @@
+name: Top 10 SKUs by units
+entity_id: Rg_ukc-m4uKvJW7Ff-Sat
+creator_id: maz@metabase.com
+display: row
+collection_id: iQ9OsRXNefjbnNlVZMNwf
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 43a019dd-3efa-4d32-a216-d1d0fba32b9b
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - PRODUCT_ID
+      - - Sample Database
+        - null
+        - PRODUCTS
+        - VENDOR
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 43a019dd-3efa-4d32-a216-d1d0fba32b9b
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 7Oty1-qTzscPA4v3Qw-rR
+type: question

@@ -1,0 +1,41 @@
+name: Paid media weekly review
+description: Paid media weekly review for Marketing & Growth.
+entity_id: QmxPrUBkIYYQCCiwkmq0a
+creator_id: maz@metabase.com
+collection_id: h86joYtP9fdg5NmZb8f8Y
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: YgHLKY6YLg1IhC-UD2MzJ
+  card_id: K44riJvh0TSso-Y6IGMRR
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: FnVKIFJTNc6bs6KBr_HQS
+  card_id: uRNHSHzCnIlGA7fUfPDE8
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 3mBbrd83mMFEGNg_pIzxJ
+  card_id: Ha6p0IweMTwH-3VOIhv4-
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

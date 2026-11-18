@@ -1,0 +1,7 @@
+name: Experiment platform
+entity_id: er7xcC3yaj7lJ3fzcxu4l
+slug: experiment_platform
+parent_id: QV_U3DL4sxDdih4ZRahbL
+serdes/meta:
+- model: Collection
+is_remote_synced: true

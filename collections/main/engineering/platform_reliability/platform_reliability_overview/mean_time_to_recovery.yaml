@@ -1,0 +1,25 @@
+name: Mean time to recovery
+entity_id: ieAWHNOkrADaojfClaKGm
+creator_id: maz@metabase.com
+display: scalar
+collection_id: Y33z2GReQX5iu6XUev5jT
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: rsN-8o6rkrG1MizjD0BCp
+type: question

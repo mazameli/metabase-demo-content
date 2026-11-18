@@ -1,0 +1,71 @@
+name: Recruiting deep dive
+description: Recruiting deep dive for People.
+entity_id: nDlCQY0jHhTwx0UZFEQQu
+creator_id: maz@metabase.com
+collection_id: ovLpJLcKeLOdQozAnJVGh
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: NOUwYDx2UJe_S0mxUUgQj
+  card_id: VCYasCx6I9v_jDUPCsfY6
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: up3XVpaQ1adem2C76VFZj
+  card_id: gzttZz055qogDP5jZSSye
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: zXPU8L0e0Ck_L4uJgX8Z9
+  card_id: Z7wATM0lWmxjVDKxaqhL0
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: odRO1XoSY06raK8pqKdx2
+  card_id: aJC2ev5SQ55ww7aZa3_B4
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: JukglCSfa9P3-EVT2WMZ2
+  card_id: ulU6yMKrw5BSd9gwO4C94
+  row: 12
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: PrUUssG64iwM0p6CgxEi4
+  card_id: brcwi-37Q06Y0MbYuE9gY
+  row: 18
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

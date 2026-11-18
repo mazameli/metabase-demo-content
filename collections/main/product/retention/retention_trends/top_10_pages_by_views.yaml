@@ -1,0 +1,40 @@
+name: Top 10 pages by views
+entity_id: BJLb3kat7S9wuNL8dXZe3
+creator_id: maz@metabase.com
+display: row
+collection_id: 5j-m2jWvt0Y62vQFMViYN
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: fed40548-6a42-4f8c-9fd5-2771e42e856f
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - PAGE_URL
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - fed40548-6a42-4f8c-9fd5-2771e42e856f
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 3E4qgI3H00j1FewiRwyf9
+type: question

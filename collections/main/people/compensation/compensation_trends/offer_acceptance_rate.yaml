@@ -1,0 +1,32 @@
+name: Offer acceptance rate
+entity_id: cy82MaR0gmecz-p9RLzPj
+creator_id: maz@metabase.com
+display: scalar
+collection_id: ZTM_NNstZLz-qa_sZxnUC
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - FEEDBACK
+          - RATING
+    source-table:
+    - Sample Database
+    - null
+    - FEEDBACK
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 7sjudvJ27FgNBxqHf5nID
+type: question

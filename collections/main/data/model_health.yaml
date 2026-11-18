@@ -1,0 +1,7 @@
+name: Model health
+entity_id: WWl_7DtUIWOidImJrRyQ_
+slug: model_health
+parent_id: QV_U3DL4sxDdih4ZRahbL
+serdes/meta:
+- model: Collection
+is_remote_synced: true

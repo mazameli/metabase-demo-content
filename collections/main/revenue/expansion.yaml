@@ -1,0 +1,7 @@
+name: Expansion
+entity_id: ILY2ff1QzP4W_H3oetne9
+slug: expansion
+parent_id: YEU0LhbQunTif7gnLxzwK
+serdes/meta:
+- model: Collection
+is_remote_synced: true

@@ -1,0 +1,25 @@
+name: Average order value
+entity_id: OlFtoTK5ucj-hNWQiIym9
+creator_id: maz@metabase.com
+display: scalar
+collection_id: 9nMBsk7FToMcQ9dBQgP9O
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: KrTqDM5GjDiKgojlXEw_L
+type: question

@@ -1,0 +1,34 @@
+name: API requests per quarter
+entity_id: 5i5ppHY1W7cxZFVsL7CqC
+creator_id: maz@metabase.com
+display: line
+collection_id: Z9Wgrc6VbFrKp3m0AqpYV
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - TIMESTAMP
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 2goWR2o93tkFkEPiakiHM
+type: question

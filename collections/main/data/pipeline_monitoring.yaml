@@ -1,0 +1,7 @@
+name: Pipeline monitoring
+entity_id: 9fvO6AcuTwl6B4XGmXBNd
+slug: pipeline_monitoring
+parent_id: QV_U3DL4sxDdih4ZRahbL
+serdes/meta:
+- model: Collection
+is_remote_synced: true

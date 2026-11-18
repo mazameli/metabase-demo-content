@@ -1,0 +1,51 @@
+name: Product feedback KPIs
+description: Product feedback KPIs for Product.
+entity_id: SqWmYJLtzCRFRWu6tDqox
+creator_id: maz@metabase.com
+collection_id: YsouTgbXg8YFNaHn8pL2n
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: RfW3Pa3DoY-Wn2ITTVZKG
+  card_id: xKH0IH8Pk7qB_nQP2Xq57
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: axX0TSLaApBxp8Xn4mADP
+  card_id: SNuTeSst5EwvGFj6D6HnX
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 7E541HZPaI1pkClVeTK83
+  card_id: 2HJkProx0jkxcOO4I1S5i
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: U-SDjSMirbLc04WkdUFNg
+  card_id: 2iSdaHeTfuqOMKo3L5KUg
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

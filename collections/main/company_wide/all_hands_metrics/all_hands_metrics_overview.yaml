@@ -1,0 +1,51 @@
+name: All-hands metrics overview
+description: All-hands metrics overview for Company-wide.
+entity_id: XUBBGj9fPOJM8bNUeQ_eN
+creator_id: maz@metabase.com
+collection_id: K_F2bEPdFVW3pJ-CHXnWU
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 0CaiHwgaeSpiFUqw9cA_b
+  card_id: gF1lH5buz3RslcSvMDiiB
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 0M2a1UBB9FLUHzhBeoazL
+  card_id: Y8d_y6kUnlBQeKVAeEcw7
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: zlIPdAyGyFXaN8NzlNs6x
+  card_id: g3mhnYBke1uoc4nDplbjy
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: p2e_cJVVAevq1jAlYh8jj
+  card_id: Ed6jv1au2gZnsDPG5QQM_
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

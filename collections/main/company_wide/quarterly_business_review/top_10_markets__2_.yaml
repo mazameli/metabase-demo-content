@@ -1,0 +1,39 @@
+name: Top 10 markets (2)
+entity_id: 3pmkK66dgtOYpIIpWzxl7
+creator_id: maz@metabase.com
+display: row
+collection_id: 9nMBsk7FToMcQ9dBQgP9O
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: f83f79dc-3e18-4d75-ad4e-7715c3328f37
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - COUNTRY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - f83f79dc-3e18-4d75-ad4e-7715c3328f37
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

@@ -1,0 +1,61 @@
+name: Retention scorecard
+description: Retention scorecard for Product.
+entity_id: hJtqju8C8C9U9VfxN5mco
+creator_id: maz@metabase.com
+collection_id: 5j-m2jWvt0Y62vQFMViYN
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: swfmdSflDwFG9bpdMKYMt
+  card_id: 4TsitOnnHg8V3Rb6oRbn5
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: EyLj_mzhGEMbkrVF63D4e
+  card_id: 3ZHEbGBwOxawNLtPSvAcW
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: hdfRvoK3mMA3g7qa4ddmm
+  card_id: mHA4w1Z_jgQIVnlrTtK7N
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: UaF2iSfz4_Qb_A0SxTwPT
+  card_id: _zkY_BzkMGaLEU6ZcjxlX
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: EV1r8QHmlE8tpnuDIym8Y
+  card_id: pnIjF2sM_aRtc54dFrkbt
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

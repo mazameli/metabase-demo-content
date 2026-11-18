@@ -1,0 +1,7 @@
+name: Customer health
+entity_id: Hr_aMa43fUyOojw8bao9i
+slug: customer_health
+parent_id: CtxBWEeq5Ti4h-aZSicbb
+serdes/meta:
+- model: Collection
+is_remote_synced: true

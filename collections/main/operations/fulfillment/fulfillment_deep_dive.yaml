@@ -1,0 +1,41 @@
+name: Fulfillment deep dive
+description: Fulfillment deep dive for Operations.
+entity_id: xC_CAsXYN0HRqWt60JmLl
+creator_id: maz@metabase.com
+collection_id: ALJMZdmLOJeAf9MxY4qii
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: K9pLsOVUr3EBpy2v7Sh7z
+  card_id: igEfcV2bdpryhbD7Ngbd0
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: DIQcjYPOLkx6bOtQM6nWa
+  card_id: ZEfakIvttMPgyoVf8UCHX
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: lZJOXJL92VWKZ2MBV1_nK
+  card_id: 2Af39t4zf_9pDl6svllHu
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

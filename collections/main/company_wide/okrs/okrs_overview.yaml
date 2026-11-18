@@ -1,0 +1,71 @@
+name: OKRs overview
+description: OKRs overview for Company-wide.
+entity_id: Gu1fjcsvG-rcoCb2g4ADj
+creator_id: maz@metabase.com
+collection_id: 2LsJh4H2Q-r0ZCmeMDoBS
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: KEIu2XtD_HadZhVRxMVw6
+  card_id: XtfyYon-1tmQ0d7V3TxvL
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: nkSwu-IJPWegxbmf9x9-N
+  card_id: 13CNyMpb29MXCTVSbKstb
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: c0Ynxbxw-UGC8zPfmm09o
+  card_id: 77F-sfD-R7OsvfP6-7_--
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: e0U5kvSgEk9gaZQfGLqw1
+  card_id: 41vB-Z7OoOWnFyTNYPNs3
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 0F_Gb7l5iEgJVkm9vFL4k
+  card_id: H-QLuFxjHv1EW-rnuEWPZ
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ESKRdiBjcrzMatOnC7qtj
+  card_id: fZ728U3QPx4-gZ0SHwU_6
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

@@ -1,0 +1,71 @@
+name: Shipping health check
+description: Shipping health check for Operations.
+entity_id: TkltgQJiQSHgKMPyS-xAP
+creator_id: maz@metabase.com
+collection_id: 5FrOnPCEowY6klaYXCCqv
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: ufrsszlil0_qdeihoCupc
+  card_id: wGWEWFk43LBF4dQVagn4B
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 60CtTrn5diRtW9Dkutrt8
+  card_id: QfaTIJsRhZMNW-pvty90i
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: nnWGpD0cuamalWSJtSOXj
+  card_id: yK0FimhbzNGwBNtNy-qah
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: R3c4dt-h5X0AXYFYOzBTN
+  card_id: gsh4zVvSnWJ6kO8Kc7fhP
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: d6D8XrmAYgVj5dlFxdaa1
+  card_id: s9I2krehT9gYjAxlXKt7H
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: HJcSOGg4U7DuF8yK6EIDO
+  card_id: FgbJFWPRj4JTVGCfdY7JX
+  row: 9
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

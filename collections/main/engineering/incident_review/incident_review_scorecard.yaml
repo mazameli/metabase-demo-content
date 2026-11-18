@@ -1,0 +1,51 @@
+name: Incident review scorecard
+description: Incident review scorecard for Engineering.
+entity_id: 6et8cFVq7jWUhMs-d5Wcz
+creator_id: maz@metabase.com
+collection_id: c9edz2QnkdL-Zfb8sAUUR
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: gXAPAx9g2IzvDI-oc4dyC
+  card_id: pVtmj3ctwfNiZnEBYApqA
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: GDx2JcGrgD3EVWwTZgLyS
+  card_id: iFnhr-CFOW1d1LujLmpuy
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: g8o8X3V66YRyMdaqXWQ8i
+  card_id: jg8l8luvdIlCJnqH6FylB
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: v5A0XOP3dNPSk5VqrBuAR
+  card_id: 9GRtkFl3ZFjm7aV4a6vGg
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

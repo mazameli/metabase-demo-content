@@ -1,0 +1,41 @@
+name: Platform reliability trends
+description: Platform reliability trends for Engineering.
+entity_id: MX-d5wl5VKS7xcIsffutr
+creator_id: maz@metabase.com
+collection_id: Y33z2GReQX5iu6XUev5jT
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 2tI4Vc2R4gosCwys12Fiy
+  card_id: s5KEM5JLjPn_MJR6EexPA
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 4co6jTCBB_rTDy2xYD2Lm
+  card_id: UHqLwlNi-OSfOM-x1wVqm
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 8QRdSqFLIyXGAr1ZDZVgu
+  card_id: X1Rp0a6n3jjlq8549jI0B
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

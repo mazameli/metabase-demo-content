@@ -1,0 +1,71 @@
+name: Sales pipeline monthly report
+description: Sales pipeline monthly report for Revenue.
+entity_id: 0sD8L9BmC-Q1SN487-w21
+creator_id: maz@metabase.com
+collection_id: eyD3-4zcC-MEdrmi5H8S_
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: wkvEYSOXEXbkp1ka3Zg3f
+  card_id: aja-OenhIlwGjp059VUFG
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: UylCj8BgoWQhtsxoTUuB7
+  card_id: TnjAH3NEOLnGMR3HA3lWf
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: u2Hxo32zJ9L2A6_omcr9M
+  card_id: Pgg69hENqZHYJ1wJtwnns
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: K_QAnEKK3UqzN8QoclyWy
+  card_id: fUcuVFzpGWKLH9_VPoS_v
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: KDVPnPsMQRrvHDKI9o5wc
+  card_id: o6CmD_95jKoAaMhB_P7lg
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ZHAIwWKQDR3sLVvpgTvOA
+  card_id: ByYOor_4_wWBv1cxcqFKq
+  row: 9
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

@@ -1,0 +1,51 @@
+name: Onboarding KPIs
+description: Onboarding KPIs for People.
+entity_id: H9vejsyFZeyil8Yv_JGd-
+creator_id: maz@metabase.com
+collection_id: rocnJc6RSLQ1K6TutzOR6
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: sikDZd6bB-thghP_5asXH
+  card_id: lHOTIfLuloIf7Kztbn9AB
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: IRkhExk6WslUR1BvqpGkm
+  card_id: VZFk8gj7i4p4wjbg-Gp8u
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: fEr6p9hDV8P8BF55AfyrF
+  card_id: f2INY3uglBRWzh521YL2H
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: UVgueOOGrW7iW6vZWjjJ4
+  card_id: 9sxYBBYOscE-hfCy5B-B0
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

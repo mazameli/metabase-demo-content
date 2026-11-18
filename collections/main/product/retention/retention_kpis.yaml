@@ -1,0 +1,51 @@
+name: Retention KPIs
+description: Retention KPIs for Product.
+entity_id: RyyQyZ2olqBNYHEiMv_hm
+creator_id: maz@metabase.com
+collection_id: 5j-m2jWvt0Y62vQFMViYN
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: okPoS4crV_7-e73huVDc4
+  card_id: lhQxER44NEI5jRInrl7wH
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: dKp9Q42oxWVPbS4zmz-mj
+  card_id: gNu1cQksNOCyl-zMH6N29
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 1O__qMVeRik8l9bkuf5At
+  card_id: BubObwWYjVzCxY68EZx2W
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: xLvxWl4o8Avfm00sT7S8x
+  card_id: Koo3KZRczoJtxiSE888hZ
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

@@ -1,0 +1,7 @@
+name: OKRs
+entity_id: 2LsJh4H2Q-r0ZCmeMDoBS
+slug: okrs
+parent_id: DrjG5jLLk6rywbRUupHJQ
+serdes/meta:
+- model: Collection
+is_remote_synced: true

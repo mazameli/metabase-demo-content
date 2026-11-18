@@ -1,0 +1,7 @@
+name: Sales pipeline
+entity_id: eyD3-4zcC-MEdrmi5H8S_
+slug: sales_pipeline
+parent_id: YEU0LhbQunTif7gnLxzwK
+serdes/meta:
+- model: Collection
+is_remote_synced: true

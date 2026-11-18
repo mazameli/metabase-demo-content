@@ -1,0 +1,51 @@
+name: Paid media deep dive
+description: Paid media deep dive for Marketing & Growth.
+entity_id: 7otqRh6Om1wVmU2bByd8j
+creator_id: maz@metabase.com
+collection_id: h86joYtP9fdg5NmZb8f8Y
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: oxWNSFEiRa86ixZfvXRwJ
+  card_id: kCy0DOZD-qwOvFgUOTwX3
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: gAEOs0t02_bZFRSU9KOrM
+  card_id: OYKAOoVHvOpH-3cEidfk5
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: CT__RZSlOY3J4E_R5UrpD
+  card_id: Rq3nVw8GknyBmh2yOSN95
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: y6bbhL1aJRH6x-bOPVguV
+  card_id: S9FfF-_yu6XWAVGbC4akX
+  row: 13
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

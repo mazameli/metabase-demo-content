@@ -1,0 +1,71 @@
+name: Campaigns scorecard
+description: Campaigns scorecard for Marketing & Growth.
+entity_id: 1k6G8shJhmzhGnns_A1tQ
+creator_id: maz@metabase.com
+collection_id: M7_OkDQBFje8HwAW5OptM
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 68X0QDkKAnqN6J2-nLWqA
+  card_id: mNQ4i-dJdO8mUXcokkwtQ
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: oYweMmagcD58NNbuBxvmp
+  card_id: kK0miVhX61i-ZxItph8ZK
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: g5deNd-MkrYVzA3xjFR3O
+  card_id: PooShOPqSmCHkWeaagMkR
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: lvQWsBYwjcZrpGU6x3Jfv
+  card_id: CRUKnG6Wma7zWKai2rzXv
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: KiL5yTcRKY7ds1kdHjgFo
+  card_id: TXQGiXyZBXE3cC_Mcn3pc
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: geZYBOj4Fbd8BQA51wN45
+  card_id: o-Xi4ceEdnW4mkWflWZFi
+  row: 9
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

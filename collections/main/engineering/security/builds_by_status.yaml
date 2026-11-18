@@ -1,0 +1,32 @@
+name: Builds by status
+entity_id: QDqzTsGoP1lFGh22RfR0K
+creator_id: maz@metabase.com
+display: pie
+collection_id: dJSEAuD67Y-h3zC2Cu8nN
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - PLAN
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

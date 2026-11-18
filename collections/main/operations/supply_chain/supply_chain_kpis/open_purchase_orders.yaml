@@ -1,0 +1,25 @@
+name: Open purchase orders
+entity_id: d8DEUUesnxkVfuBWLEzAK
+creator_id: maz@metabase.com
+display: scalar
+collection_id: HIxZAz8FPw1pugfW_nKdA
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: R0pg1XQk55sbfFAu5Rkt5
+type: question

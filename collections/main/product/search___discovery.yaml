@@ -1,0 +1,7 @@
+name: Search & discovery
+entity_id: VCYTNbw3RQGMfZLE1Ibg2
+slug: search___discovery
+parent_id: v5zZh8BYrn8sD9lWFieGs
+serdes/meta:
+- model: Collection
+is_remote_synced: true

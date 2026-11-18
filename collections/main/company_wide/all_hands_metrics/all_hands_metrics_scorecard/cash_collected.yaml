@@ -1,0 +1,25 @@
+name: Cash collected
+entity_id: PgJHrnW6eEH-Cb_yvUykZ
+creator_id: maz@metabase.com
+display: scalar
+collection_id: K_F2bEPdFVW3pJ-CHXnWU
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: NYLXn5QdCpP6AWUbv_nZJ
+type: question

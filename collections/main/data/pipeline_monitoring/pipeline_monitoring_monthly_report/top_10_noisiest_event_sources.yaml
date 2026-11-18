@@ -1,0 +1,40 @@
+name: Top 10 noisiest event sources
+entity_id: 8NxajT80WrALDfVCBiDBh
+creator_id: maz@metabase.com
+display: row
+collection_id: 9fvO6AcuTwl6B4XGmXBNd
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: b9fcc425-1ea3-4462-b203-1da03769ec17
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - COUNTRY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - b9fcc425-1ea3-4462-b203-1da03769ec17
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 6PZzLs26VAnQ98MMHE84N
+type: question

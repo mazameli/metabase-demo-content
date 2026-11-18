@@ -1,0 +1,41 @@
+name: Expansion trends
+description: Expansion trends for Revenue.
+entity_id: 63PvZcknEwEsYtPNgqLxK
+creator_id: maz@metabase.com
+collection_id: ILY2ff1QzP4W_H3oetne9
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: q6ip23zIK1LYNNB84LM5Y
+  card_id: Kh0uUAUdL2lqipjf1lUAK
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: N_BJhlZMH1toIMZFwpMeQ
+  card_id: -1cQgY4tszanRUqH1_1iG
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: YZu3S4VeLueGTluvOoY4Q
+  card_id: kg2MIu9odV3G1jsCvFFW8
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

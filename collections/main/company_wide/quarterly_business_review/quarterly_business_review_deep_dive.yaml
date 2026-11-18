@@ -1,0 +1,51 @@
+name: Quarterly business review deep dive
+description: Quarterly business review deep dive for Company-wide.
+entity_id: Z0NZ-xeY0ZHwRLkh7Gxrv
+creator_id: maz@metabase.com
+collection_id: 9nMBsk7FToMcQ9dBQgP9O
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: ufUNihRuijltf-wWWJiYX
+  card_id: LvdCKvKdTFTJe_OteJLeC
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: AF0ej5LBz98ws-xawz2NJ
+  card_id: 2pF6Vm9dOW-P-S97lLO5U
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: WtyAbUT8X07DwxPjjj8Fl
+  card_id: l-lHOYA_O7M0Eg8x-obMs
+  row: 13
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: r_TiKZUuITVHgojLU8BUB
+  card_id: nh7Tb5XxPES1jWUFI4wQ1
+  row: 20
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

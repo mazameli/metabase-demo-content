@@ -1,0 +1,41 @@
+name: Pipeline monitoring monthly report
+description: Pipeline monitoring monthly report for Data.
+entity_id: 6PZzLs26VAnQ98MMHE84N
+creator_id: maz@metabase.com
+collection_id: 9fvO6AcuTwl6B4XGmXBNd
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: bMguBwQ45TYxRFT3-ecoG
+  card_id: 8NxajT80WrALDfVCBiDBh
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Xe9MnZG_vi_Ne5cF0INi4
+  card_id: jbE26S5lEKpAjBfTF0mUt
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: u7vvA1DneCgnDUw993Kvp
+  card_id: s913Jvt0Vchzcn6QJ0tsO
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

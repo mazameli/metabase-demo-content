@@ -1,0 +1,34 @@
+name: Leads per month
+entity_id: Ha6p0IweMTwH-3VOIhv4-
+creator_id: maz@metabase.com
+display: line
+collection_id: h86joYtP9fdg5NmZb8f8Y
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: month
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - CANCELED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: QmxPrUBkIYYQCCiwkmq0a
+type: question

@@ -1,0 +1,36 @@
+name: Deploys this week
+entity_id: C9G08Ou20GWeDCE1KCwCM
+creator_id: maz@metabase.com
+display: scalar
+collection_id: 8DjMjHB5GRyF9OQuhWySE
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    filters:
+    - - =
+      - {}
+      - - field
+        - base-type: type/Boolean
+          effective-type: type/Boolean
+        - - Sample Database
+          - null
+          - ACCOUNTS
+          - ACTIVE_SUBSCRIPTION
+      - true
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 1CHCpZ6IWsl1DAengLD2j
+type: question

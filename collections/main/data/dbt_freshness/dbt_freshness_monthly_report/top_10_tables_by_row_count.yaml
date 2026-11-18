@@ -1,0 +1,40 @@
+name: Top 10 tables by row count
+entity_id: yluhRMwucHh7zLXujNlh7
+creator_id: maz@metabase.com
+display: row
+collection_id: fOUsB2EVoUlwj2nJPtj45
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: b391af24-b676-4444-a9d9-d945e5f3db46
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - PEOPLE
+        - CITY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - b391af24-b676-4444-a9d9-d945e5f3db46
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: bzx1dJsNaXFsNGbkw4k96
+type: question

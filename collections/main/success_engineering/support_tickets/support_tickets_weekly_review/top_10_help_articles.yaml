@@ -1,0 +1,40 @@
+name: Top 10 help articles
+entity_id: Idu5dCF2Ih9HlmQGIfdrg
+creator_id: maz@metabase.com
+display: row
+collection_id: RR-k1MNEW_tKlRZKjpodO
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 80520657-53d6-48b3-a170-9c9c5b2946a0
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - PAGE_URL
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 80520657-53d6-48b3-a170-9c9c5b2946a0
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: Te-Xpl-bRoZpnfITNH5xR
+type: question

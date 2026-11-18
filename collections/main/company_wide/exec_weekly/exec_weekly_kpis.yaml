@@ -1,0 +1,71 @@
+name: Exec weekly KPIs
+description: Exec weekly KPIs for Company-wide.
+entity_id: 8pqZBSRHTZVQpvMLY9iDu
+creator_id: maz@metabase.com
+collection_id: Aqrsu8sW5zlt2_hknJYzJ
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: KF9ziIQc5MQEtJOH5SjY5
+  card_id: dMkUHJjmIshIeZ5FA1Y3p
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: -JYQk5Xn4prp34g1JDOgW
+  card_id: VS2ZBcLXag4Z7iGz3-KzT
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: YWTs3if4OTEIG4x_z5I8r
+  card_id: DBPWpbjRhigNiaHwg-4HB
+  row: 0
+  col: 12
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: -R1xrED3xZ40BoenKnJ4l
+  card_id: _o2-_SpyjTK_dnhux8bCp
+  row: 3
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: YxW5o7c_KhYtA6aRnyw_B
+  card_id: JYkN6LHBRXw8XoGzjXDYS
+  row: 3
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: aKRCGjICZmqjRrC7evjaf
+  card_id: AbBfGOMwMaTOmV6ND0kdo
+  row: 9
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

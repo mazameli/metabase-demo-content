@@ -1,0 +1,7 @@
+name: Product
+description: Official product dashboards and questions.
+entity_id: v5zZh8BYrn8sD9lWFieGs
+slug: product
+serdes/meta:
+- model: Collection
+is_remote_synced: true

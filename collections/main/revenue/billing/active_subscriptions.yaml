@@ -1,0 +1,31 @@
+name: Active subscriptions
+entity_id: Hzvars4EB72VsmgX_Nlbj
+creator_id: maz@metabase.com
+display: scalar
+collection_id: q9NRusZ7d18UqDtxfMN33
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - avg
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - TOTAL
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

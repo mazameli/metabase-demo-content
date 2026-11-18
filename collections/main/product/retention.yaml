@@ -1,0 +1,7 @@
+name: Retention
+entity_id: 5j-m2jWvt0Y62vQFMViYN
+slug: retention
+parent_id: v5zZh8BYrn8sD9lWFieGs
+serdes/meta:
+- model: Collection
+is_remote_synced: true

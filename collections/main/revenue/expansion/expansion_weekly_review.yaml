@@ -1,0 +1,71 @@
+name: Expansion weekly review
+description: Expansion weekly review for Revenue.
+entity_id: xibz0-XitRl79llvwmKV_
+creator_id: maz@metabase.com
+collection_id: ILY2ff1QzP4W_H3oetne9
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: cTa3wX4VaWEcClo0LIriR
+  card_id: LAHo_MNNic1bhIyPLkLPx
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: k21eXQj9yP1JkmwUo7F0A
+  card_id: OMxrFl4oB8Up0ZpgOqBuW
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: qpKyswc0MAjUQLE10BRlf
+  card_id: sAH65tyJgmmVr8gxv7rcw
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: RtZjPVSFtbDt2LV2cf8me
+  card_id: o_-PP5REYts_vlXAo-xPl
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Va1L_gxmbcsU7iI3UzT08
+  card_id: HNkA27yaVwVfr9QzWraYu
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: -POzhseHU0shvUh2zqAYU
+  card_id: VgLRJcgqowMZQQlgzbVZX
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

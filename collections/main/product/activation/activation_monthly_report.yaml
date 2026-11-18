@@ -1,0 +1,41 @@
+name: Activation monthly report
+description: Activation monthly report for Product.
+entity_id: z_LuE6NmffUZ8CPQVlC-r
+creator_id: maz@metabase.com
+collection_id: YUOagFebfp1FaPKuHxTby
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: J99A349al6sFjnsGGygsF
+  card_id: GMHBGEgWWZsStQ7f9eNLb
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Gfc5Rc0JDQryCynAyotkZ
+  card_id: VtETq95M3JtfxSXFRbtI1
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: XGcUZmPSXw1XA5yfwT3M_
+  card_id: 5U1F1t1ssNQi6lGE6Vuqx
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

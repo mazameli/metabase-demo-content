@@ -1,0 +1,40 @@
+name: Top 10 referrers
+entity_id: ahCYmY_Wzeyr6nDuKfHKN
+creator_id: maz@metabase.com
+display: row
+collection_id: GzBPPOJQbFExl52pqXFcI
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 6a8875a2-db91-40e5-9231-45393fce60c5
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - COUNTRY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 6a8875a2-db91-40e5-9231-45393fce60c5
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: Giv_0j26jrTk9BWOszhIX
+type: question

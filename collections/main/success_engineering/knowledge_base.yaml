@@ -1,0 +1,7 @@
+name: Knowledge base
+entity_id: 3V4QvjWIByuFjBwS0KN_p
+slug: knowledge_base
+parent_id: CtxBWEeq5Ti4h-aZSicbb
+serdes/meta:
+- model: Collection
+is_remote_synced: true

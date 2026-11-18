@@ -1,0 +1,61 @@
+name: Escalations trends
+description: Escalations trends for Success Engineering.
+entity_id: l01lWzNzVQ8n2u7FHxICk
+creator_id: maz@metabase.com
+collection_id: DhiLdWsEWieVmhBU1NfPT
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: _qwT5P3_8AR1w0BNQDBb6
+  card_id: DELRPd0k5aIF0-VxBBXsH
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: NLOPG9Yz7CiGJwaWZyat0
+  card_id: 9zcBdaX4nk6Nwlhtt2ZkY
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: kNVDeGiBmt6JFxunSHP9t
+  card_id: MRmFSjNRtQ1EKXHObIbiE
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 8plqW4Fi49bAexEuxouZ3
+  card_id: I5IPyBsKwZTP7wC5nuDNc
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ybtqkAnWCaONnyDlnQeR6
+  card_id: GBcIbK39naHAQ2WVWkobM
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

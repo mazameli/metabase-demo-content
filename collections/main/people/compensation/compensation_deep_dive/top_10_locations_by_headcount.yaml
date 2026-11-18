@@ -1,0 +1,40 @@
+name: Top 10 locations by headcount
+entity_id: qb1NnzavtRlwznac4-hMd
+creator_id: maz@metabase.com
+display: row
+collection_id: ZTM_NNstZLz-qa_sZxnUC
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 9421859d-1693-417d-bf45-dc55821cff92
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - COUNTRY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 9421859d-1693-417d-bf45-dc55821cff92
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: hrArAzvZbZ0OhiirlDjY3
+type: question

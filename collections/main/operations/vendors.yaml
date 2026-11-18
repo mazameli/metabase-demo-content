@@ -1,0 +1,7 @@
+name: Vendors
+entity_id: Bo8wrNxY5faz2nN3FBEiu
+slug: vendors
+parent_id: C_gWzciDbiEO-FvhHLM0y
+serdes/meta:
+- model: Collection
+is_remote_synced: true

@@ -1,0 +1,71 @@
+name: Deploys & releases deep dive
+description: Deploys & releases deep dive for Engineering.
+entity_id: f2efFXmG1EnmiecJvhNgl
+creator_id: maz@metabase.com
+collection_id: 0AG-N_qYvk86C0L501Efh
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: MtMrQ9l8Q7rNmrWBLD7i9
+  card_id: Id2rTHJru6jFNK3impC2l
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: gL-9oKZJLEHHVHVkCIrWz
+  card_id: a-79x5RLi9qvwH_gemQ8u
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: Y3-_uxfvuE-zb3_kNIlUC
+  card_id: pA44EGYbS58Pe-XAmp-bL
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ob7h35-aL4o77PDLIqWJy
+  card_id: q7ojiK1BBeB-ijGCWjh1_
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: bmdf09Vlca5THU4ZXFxNw
+  card_id: PZasPLfKW5pvBApmResYS
+  row: 13
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: QCdbVGU7MxllvnrVs8iq7
+  card_id: 6655K7qLEbdWQQTd3SjD6
+  row: 20
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

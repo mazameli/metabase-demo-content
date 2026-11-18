@@ -1,0 +1,71 @@
+name: Shipping weekly review
+description: Shipping weekly review for Operations.
+entity_id: zh-TTMXOqAxqwoWTmLzFo
+creator_id: maz@metabase.com
+collection_id: 5FrOnPCEowY6klaYXCCqv
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 9veKDjEtoTJ9wBYoggCh-
+  card_id: eKavBWxWMNsujkjagEExR
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: YB5iF60dNJauM5F0tdY6I
+  card_id: NPLgMZiSQXg6bzFu616Fk
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: _6ephr_Ob2dZG1MJ8wVak
+  card_id: TuNzsjTL8hVBU_ybJbrgi
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: -nSDqXrhO8mbFloBOIp_A
+  card_id: Zj2pQf9yTtPEWvEQo5IS8
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: O7F-QFO9SEH-85kCh-DW5
+  card_id: p1Zgz6NUdCEu-9bv_3jnj
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: IO9kGE3RwzoMkD2V7pelH
+  card_id: Tv_wCdOrOg1IAJw6rOpuA
+  row: 19
+  col: 0
+  size_x: 24
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

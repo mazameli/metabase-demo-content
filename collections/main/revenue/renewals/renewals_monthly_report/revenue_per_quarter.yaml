@@ -1,0 +1,34 @@
+name: Revenue per quarter
+entity_id: 04obHiED5X6lh-ecpNpm_
+creator_id: maz@metabase.com
+display: bar
+collection_id: jYRp7P3FTcqt6glZKBEGi
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - INVOICES
+        - DATE_RECEIVED
+    source-table:
+    - Sample Database
+    - null
+    - INVOICES
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: nbZ6rrLmECH8NXAPU4a8-
+type: question

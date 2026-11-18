@@ -1,0 +1,33 @@
+name: Training by track
+entity_id: go51GZOjbqlXfLTNhmU86
+creator_id: maz@metabase.com
+display: bar
+collection_id: uO8XkiFLc4rIwoF_eueiA
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - PEOPLE
+        - SOURCE
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: CqnQs8PM3yBcOguqgDXTf
+type: question

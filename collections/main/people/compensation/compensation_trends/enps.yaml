@@ -1,0 +1,25 @@
+name: eNPS
+entity_id: XRuYQLL-lu1-queHKfeRn
+creator_id: maz@metabase.com
+display: scalar
+collection_id: ZTM_NNstZLz-qa_sZxnUC
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 7sjudvJ27FgNBxqHf5nID
+type: question

@@ -1,0 +1,40 @@
+name: Top 10 tables by row count
+entity_id: 3qob97NH-pEVv2wLwnmd5
+creator_id: maz@metabase.com
+display: row
+collection_id: 1PhcnUFFp-lxNC_kheqGx
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 1db70634-9c22-4dfb-90e5-774db1ebd284
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - COUNTRY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 1db70634-9c22-4dfb-90e5-774db1ebd284
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 2chs3qlwD2Wt_HXE8NzAd
+type: question

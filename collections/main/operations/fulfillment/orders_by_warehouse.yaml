@@ -1,0 +1,39 @@
+name: Orders by warehouse
+entity_id: Oc30JAkDoW_s1lHaHw0zF
+creator_id: maz@metabase.com
+display: pie
+collection_id: ALJMZdmLOJeAf9MxY4qii
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - INVOICES
+          - PAYMENT
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - INVOICES
+        - PLAN
+    source-table:
+    - Sample Database
+    - null
+    - INVOICES
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

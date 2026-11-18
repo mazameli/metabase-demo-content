@@ -1,0 +1,71 @@
+name: Vendors scorecard
+description: Vendors scorecard for Operations.
+entity_id: A87Jebj_McMN6cZUO4np7
+creator_id: maz@metabase.com
+collection_id: Bo8wrNxY5faz2nN3FBEiu
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: q0kySDQMlwKMrD84eR60w
+  card_id: uEDIPhuddALR0Hxnc5Jv1
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: ZPv4t8AWd4A6A5QmR3Gsq
+  card_id: ZrGOYNqFqqDXk9S1olfhr
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: JoUxKzAGuIsKht99cv_8E
+  card_id: h4hDyzTQowRgujDy2TCgB
+  row: 0
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: zsUftTzl7wv3fPdner6xC
+  card_id: _XkjtKJVzjBPjJRj98o1Z
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: RXhgeP63Fmu8zQwU_8LsM
+  card_id: AEaEOeRHL5DtN8DnWufRx
+  row: 12
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: mmqKYJX_X6YXqH2Y3PCZ5
+  card_id: cUiUJit2HNZ6ddg99lMBq
+  row: 19
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

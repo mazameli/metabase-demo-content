@@ -1,0 +1,41 @@
+name: Bookings health check
+description: Bookings health check for Revenue.
+entity_id: 2x2cgJ71Rb36bsTo0iDGV
+creator_id: maz@metabase.com
+collection_id: _0KJVycShz4o6-K69Xdlu
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: 49IHKU49gXIfFlR6FOwPq
+  card_id: bstU_FBB6VY2m_1xhkm8X
+  row: 0
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: QBBtiXnXLywIPnTgbgLlk
+  card_id: TuOTyXx2LFEnixMUIhvjt
+  row: 6
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: rIn80yI3_iredfD7adg7i
+  card_id: 1hSwSoEVh-lZr41Pe1cVN
+  row: 13
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

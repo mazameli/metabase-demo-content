@@ -1,0 +1,51 @@
+name: Website funnel weekly review
+description: Website funnel weekly review for Marketing & Growth.
+entity_id: Z6UcfPjwWy_A--s-FTvBD
+creator_id: maz@metabase.com
+collection_id: GzBPPOJQbFExl52pqXFcI
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: HoGYBasN7Fx1Z-845VoYB
+  card_id: ED-E0TAIw5cMSMza9xZIo
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: RbIRcu7Lkvc7cKm3k1qvI
+  card_id: PG3U0yzCUPLy8WYRdauvN
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: U8ahvMRNIb2-8cOyexwhZ
+  card_id: VI54RiNLFdBhU3E0_aYfi
+  row: 3
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: -W1qoJPaUCePghOI58gl8
+  card_id: XRw8yqS1StVTwZlwjDsuQ
+  row: 10
+  col: 0
+  size_x: 24
+  size_y: 7
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

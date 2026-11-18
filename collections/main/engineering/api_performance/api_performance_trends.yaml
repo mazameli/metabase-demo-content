@@ -1,0 +1,61 @@
+name: API performance trends
+description: API performance trends for Engineering.
+entity_id: JETFTJhmBQ9xi3JaUfSs6
+creator_id: maz@metabase.com
+collection_id: QaaoIRo50fxVjHpl96Q0h
+parameters: []
+serdes/meta:
+- model: Dashboard
+dashcards:
+- entity_id: I4uJCLqwsX0BLt0PJOqPm
+  card_id: 1W_Qkp1oeGquy0SpkRG-y
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: kQxLxwyzQ_CQ_htd8EW2o
+  card_id: oaVORs-vQH2Rvtmc48g4H
+  row: 0
+  col: 6
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: EZsKtxQ8Z7gsb94YQw7wf
+  card_id: xjWvyb0CwkWwoRzDj0nmY
+  row: 6
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: EXY5AwyeUnXlAJ4WOohGl
+  card_id: fNiH551xyE9ZKbqOJcWrD
+  row: 6
+  col: 12
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+- entity_id: 64svH4WRBgdfGz1dQgAAB
+  card_id: LzWwCiGE_z6vi9ZSHHEjU
+  row: 12
+  col: 0
+  size_x: 12
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings: {}
+tabs: []
+width: fixed

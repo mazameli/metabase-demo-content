@@ -1,0 +1,32 @@
+name: Accounts by health
+entity_id: HBGJJqRle6OaaE5KRJUlw
+creator_id: maz@metabase.com
+display: bar
+collection_id: QbjlyxPMFe_u2h5EAJMgA
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - BUTTON_LABEL
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question

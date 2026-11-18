@@ -1,0 +1,34 @@
+name: Deploys per quarter
+entity_id: QhHZJcBsIIPS3rB141u_d
+creator_id: maz@metabase.com
+display: area
+collection_id: QaaoIRo50fxVjHpl96Q0h
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: quarter
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: WJSLhKKUQZL3NLy1bzbSf
+type: question

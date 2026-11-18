@@ -1,0 +1,47 @@
+name: Revenue by state (3)
+entity_id: TuOTyXx2LFEnixMUIhvjt
+creator_id: maz@metabase.com
+display: map
+collection_id: _0KJVycShz4o6-K69Xdlu
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Float
+          effective-type: type/Float
+        - - Sample Database
+          - null
+          - ORDERS
+          - TOTAL
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+        source-field:
+        - Sample Database
+        - null
+        - ORDERS
+        - USER_ID
+      - - Sample Database
+        - null
+        - PEOPLE
+        - STATE
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings:
+  map.region: us_states
+  map.type: region
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: 2x2cgJ71Rb36bsTo0iDGV
+type: question

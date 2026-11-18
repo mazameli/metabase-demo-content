@@ -1,0 +1,40 @@
+name: Top 10 countries by tickets
+entity_id: PkDT5NgPirmj7VorFXWPM
+creator_id: maz@metabase.com
+display: row
+collection_id: 3V4QvjWIByuFjBwS0KN_p
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 7192d648-4746-439d-a171-a10a21e201c3
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - COUNTRY
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 7192d648-4746-439d-a171-a10a21e201c3
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: iKIys5_UxFxrPymRPa6az
+type: question

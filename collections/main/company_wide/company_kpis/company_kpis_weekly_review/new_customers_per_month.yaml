@@ -1,0 +1,34 @@
+name: New customers per month
+entity_id: QTVvRz5wtNa6f3u1PfbAZ
+creator_id: maz@metabase.com
+display: bar
+collection_id: 4VICIIBUweuaKk9ivR-BF
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: month
+      - - Sample Database
+        - null
+        - ACCOUNTS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ACCOUNTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: UGdre4bbLdTgdvxC9bmsD
+type: question

@@ -1,0 +1,34 @@
+name: Site visits per week
+entity_id: eSh7BOKOrCjGKq7KsmcJ0
+creator_id: maz@metabase.com
+display: line
+collection_id: EbYWCwLkCdBt2rtNBXZl2
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    breakout:
+    - - field
+      - base-type: type/DateTime
+        effective-type: type/DateTime
+        temporal-unit: week
+      - - Sample Database
+        - null
+        - ORDERS
+        - CREATED_AT
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: frczKMBTG32XE4vxp-4VH
+type: question

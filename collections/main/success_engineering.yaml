@@ -1,0 +1,7 @@
+name: Success Engineering
+description: Official success engineering dashboards and questions.
+entity_id: CtxBWEeq5Ti4h-aZSicbb
+slug: success_engineering
+serdes/meta:
+- model: Collection
+is_remote_synced: true

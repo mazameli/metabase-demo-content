@@ -1,0 +1,40 @@
+name: Top 10 referrers (2)
+entity_id: uRNHSHzCnIlGA7fUfPDE8
+creator_id: maz@metabase.com
+display: row
+collection_id: h86joYtP9fdg5NmZb8f8Y
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - lib/uuid: 2d6cb66c-f6f5-4893-b505-43b4a92b0bd4
+    breakout:
+    - - field
+      - base-type: type/Text
+        effective-type: type/Text
+      - - Sample Database
+        - null
+        - ANALYTIC_EVENTS
+        - PAGE_URL
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - aggregation
+        - {}
+        - 2d6cb66c-f6f5-4893-b505-43b4a92b0bd4
+    source-table:
+    - Sample Database
+    - null
+    - ANALYTIC_EVENTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+dashboard_id: QmxPrUBkIYYQCCiwkmq0a
+type: question

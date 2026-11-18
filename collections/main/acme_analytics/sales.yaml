@@ -1,8 +1,0 @@
-name: Sales
-description: Revenue, orders, and product performance.
-entity_id: rkyrVAazmDSC5-W92wR_D
-slug: sales
-parent_id: 5zbkyEG6A_FOPMdcFLh-g
-serdes/meta:
-- model: Collection
-is_remote_synced: true
