@@ -1,0 +1,25 @@
+name: Customer count
+description: Number of people who have signed up.
+entity_id: gxRKNUy7ObvpeurnVcvUk
+creator_id: maz@metabase.com
+display: scalar
+collection_id: UFs9YzoRBv1munhQ_MOEb
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Sample Database
+    - null
+    - PEOPLE
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: metric

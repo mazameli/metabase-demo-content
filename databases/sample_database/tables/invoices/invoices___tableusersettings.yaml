@@ -1,0 +1,8 @@
+collection_id: RTVq6oi1QTti4s4iAu_2N
+is_published: true
+table_id:
+- Sample Database
+- null
+- INVOICES
+serdes/meta:
+- model: TableUserSettings

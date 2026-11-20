@@ -1,0 +1,9 @@
+name: Customers
+description: People, accounts and what they tell us.
+entity_id: 6x6EBvbsqFGNQ_GhZ30qb
+slug: customers
+type: library-data
+parent_id: librarylibrarydatadat
+serdes/meta:
+- model: Collection
+is_remote_synced: true

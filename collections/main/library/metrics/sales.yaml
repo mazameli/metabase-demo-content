@@ -1,0 +1,9 @@
+name: Sales
+description: Revenue and order metrics.
+entity_id: cBSeB8nq8zaWIvU9jgLmw
+slug: sales
+type: library-metrics
+parent_id: librarylibrarymetrics
+serdes/meta:
+- model: Collection
+is_remote_synced: true

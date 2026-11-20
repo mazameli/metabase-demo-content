@@ -1,0 +1,9 @@
+name: Commerce
+description: Orders, products and billing.
+entity_id: RTVq6oi1QTti4s4iAu_2N
+slug: commerce
+type: library-data
+parent_id: librarylibrarydatadat
+serdes/meta:
+- model: Collection
+is_remote_synced: true

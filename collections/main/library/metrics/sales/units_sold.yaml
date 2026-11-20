@@ -1,0 +1,32 @@
+name: Units sold
+description: Total quantity of products ordered.
+entity_id: TEuOhdxA5lbx5NgAP3Bub
+creator_id: maz@metabase.com
+display: scalar
+collection_id: cBSeB8nq8zaWIvU9jgLmw
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - aggregation:
+    - - sum
+      - {}
+      - - field
+        - base-type: type/Integer
+          effective-type: type/Integer
+        - - Sample Database
+          - null
+          - ORDERS
+          - QUANTITY
+    source-table:
+    - Sample Database
+    - null
+    - ORDERS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: metric

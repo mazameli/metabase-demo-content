@@ -1,0 +1,9 @@
+name: Customers
+description: Customer and account metrics.
+entity_id: UFs9YzoRBv1munhQ_MOEb
+slug: customers
+type: library-metrics
+parent_id: librarylibrarymetrics
+serdes/meta:
+- model: Collection
+is_remote_synced: true
