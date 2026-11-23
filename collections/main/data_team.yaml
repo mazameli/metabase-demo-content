@@ -1,0 +1,7 @@
+name: Data team
+description: Official data team dashboards and questions.
+entity_id: QV_U3DL4sxDdih4ZRahbL
+slug: data_team
+serdes/meta:
+- model: Collection
+is_remote_synced: true
